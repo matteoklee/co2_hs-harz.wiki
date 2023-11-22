@@ -3,8 +3,8 @@ Ziel dieser Software ist die Bereitstellung einer REST API, welche im Rahmen des
 
 ## Inhalt
 1. [Endpoints]()
-1.1. [Emission]()
-1.2. [Transport]()
-1.3. [Attraction]()
+1. [Emission]()
+1. [Transport]()
+1. [Attraction]()
 
 2. [Aussicht / Geplante Features]()
