@@ -1,0 +1,1 @@
+![Hochschule Harz Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Logo-hochschule-harz-2014.svg/1280px-Logo-hochschule-harz-2014.svg.png)
