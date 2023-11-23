@@ -4,7 +4,7 @@ Dieser API Endpunkt stellt Funktionen zur Berechnung der CO2-Emission zur Verfü
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
-| POST   | /api/emission         | Berechnet den CO<sub>2</sub> Ausstoß für ein Transportmedium zwischen Start- und Zielort | [JSON](#beispiel-request-body)        | [JSON](#response-body)                      |
+| POST   | /api/emission         | Berechnet den CO<sub>2</sub> Ausstoß für ein Transportmedium zwischen Start- und Zielort | [JSON](#beispiel-request-body)        | [JSON](#api_response)                      |
 
 
 
