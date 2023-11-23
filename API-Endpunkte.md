@@ -5,6 +5,6 @@ Alle nachfolgenden Endpunkte sind aktuell unter dieser URL erreichbar: <br>
 ## Endpunkte
 | URL             | Beschreibung |
 |:---------------:|--------------|
-| /api/emission   | Berechnung der CO2 Emission
-| /api/transport  | Abfrage von Transportmitteln, Treibstoff, etc.
-| /api/attractions| Abfrage und Verwaltung von Attraktionen
+| /api/[emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpunkt)   | Berechnung der CO2 Emission
+| /api/[transport]()  | Abfrage von Transportmitteln, Treibstoff, etc.
+| /api/[attractions](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpunkt)| Abfrage und Verwaltung von Attraktionen
