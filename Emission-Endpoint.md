@@ -35,8 +35,9 @@ Folgende Wertepaare werden im Request Body benötigt:
     "endLocation":"Wernigerode",
     "transportMediumDTO":{
         "transportMediumName":"Pkw",
-        "transportMediumSize":"gross",  # Hier können sowohl die Bezeichnung,
-        "transportMediumFuel":2         # als auch die ID genutzt werden 
+        # Hier können sowohl die Bezeichnung, als auch die ID genutzt werden 
+        "transportMediumSize":"gross",  
+        "transportMediumFuel":2 
     },
 }
 ```
