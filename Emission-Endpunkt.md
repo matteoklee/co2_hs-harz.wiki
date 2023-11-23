@@ -21,7 +21,7 @@ Folgende Wertepaare werden im Request Body benötigt:
 |:----------------:|:------:|--------------|----------------------------------------|-----------------------|
 |startLocation     | String | -            | Name des Startorts                     | "Magdeburg"           |
 |endLocation       | String | -            | Name des Zielorts                      | "Wernigerode"         |
-|transportMediumDTO| JSON   | -            | Das zu verwendende [Transportmedium](#transportmedium-transferobjekt) | [JSON](#beispiel) |
+|transportMediumDTO| JSON   | -            | Das zu verwendende [Transportmedium](#transportmedium-transferobjekt-dto) | [JSON](#beispiel) |
 
 <br>
 
