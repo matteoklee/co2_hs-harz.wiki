@@ -3,6 +3,8 @@
 
 This REST API is developed as part of the team project course at Harz University of Applied Sciences.
 
+> 🌐 http://217.160.66.229:8080/api/attractions
+
 ### Endpoints
 
 | Method | URL                   | Description                   | Sample Response                   | Sample Request Body       |
