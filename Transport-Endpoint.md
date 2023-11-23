@@ -16,7 +16,7 @@ Dieser API Endpunkt stellt Funktionen zur Abfrage der Transportmedien zur Verfü
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
 ### Header
-> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis benötigt sein.
+> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
 
 ## API Response
 Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** ein Array mit allen verfügbaren Transportmedien zurückgeben.
