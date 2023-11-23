@@ -29,13 +29,14 @@ Folgende Wertepaare werden im Request Body benötigt:
 
 #### Beispiel Request Body:
 
+> ℹ️ Für `transportMediumSize` und `transportMediumFuel` kann sowohl die ID, als auch der Bezeichner verwendet werden
+
 ```json
 {
     "startLocation":"Magdeburg",
     "endLocation":"Wernigerode",
     "transportMediumDTO":{
-        "transportMediumName":"Pkw",
-        # Hier können sowohl die Bezeichnung, als auch die ID genutzt werden 
+        "transportMediumName":"Pkw", 
         "transportMediumSize":"gross",  
         "transportMediumFuel":2 
     },
