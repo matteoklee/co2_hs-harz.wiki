@@ -6,5 +6,5 @@ Ziel dieser Software ist die Bereitstellung einer [REST API](https://de.wikipedi
  1.2. [Transport]() <br>
  1.3. [Attraction]() <br>
 
-2. [Aussicht / Geplante Features]()
+2. [Aussicht und Geplante Features]()
 
