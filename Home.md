@@ -1,4 +1,5 @@
-Ziel dieser Software ist die Bereitstellung einer [REST API](https://de.wikipedia.org/wiki/Representational_State_Transfer), welche im Rahmen des CO2-Rechners der Hochschule Harz eingesetzt wird, um den CO2-Ausstoß einer Reise zu berechnen.
+Diese Software ist Teil des CO2-Rechners der Hochschule Harz. <br>
+Ziel ist es, eine [REST API](https://de.wikipedia.org/wiki/Representational_State_Transfer) zur Berechnung des CO2-Ausstoßes auf Reisen von und nach Wernigerode, sowie zwischen anderen Orten bereitzustellen.
 
 ## Inhalt
 1. [Endpunkte](https://github.com/matteoklee/co2_hs-harz/wiki/API-Endpunkte) <br>
