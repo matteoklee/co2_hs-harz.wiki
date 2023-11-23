@@ -12,7 +12,7 @@ Dieser API Endpunkt stellt Funktionen zur Berechnung der CO2-Emission zur Verfü
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
 ### Header
-> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis benötigt sein.
+> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
 
 ### Body
 Folgende Wertepaare werden im Request Body benötigt:
