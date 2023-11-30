@@ -8,7 +8,7 @@ Als Request-Objekt besteht es aus folgenden drei Eigenschaften ([Genauere Angabe
 Als Response-Objekt kommen die Eigenschaften... <br>
 * ID
 * Dateiname
-* Verbrauch _(Treibstoffverbrauch)_
+* Treibstoffverbrauch
 
 dazu. Siehe hierfür die Beispiele der [Transport API](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body)
 
