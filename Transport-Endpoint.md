@@ -9,11 +9,11 @@ Für nähere Informationen zum Objekt `TransportMedium` siehe [TransportMedium](
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
-| GET    | /api/transport        | Gibt Liste aller verfügbaren [Transportmedien](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint/_edit#beispiel-response-body)
-| GET    | /api/transport/size        | Gibt Liste aller verfügbaren [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint/_edit#beispiel-response-body-1)
-| GET    | /api/transport/size/{id}   | Gibt Liste aller verfügbaren [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe)-Varianten für ein spezifisches [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) mit `transportMediumName=id`  zurück | - | [JSON](#response-body)
-| GET    | /api/transport/fuel        | Gibt Liste aller verfügbaren [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) zurück | - | [JSON](#response-body)
-| GET    | /api/transport/fuel/{id}   | Gibt Liste aller verfügbaren [Treibstoff](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff)-Varianten für ein spezifisches [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) mit `transportMediumName=id`  zurück | - | [JSON](#response-body)
+| GET    | /api/transport        | Gibt Liste aller verfügbaren [Transportmedien](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body)
+| GET    | /api/transport/size        | Gibt Liste aller verfügbaren [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-1)
+| GET    | /api/transport/size/{id}   | Gibt Liste aller verfügbaren [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe)-Varianten für ein spezifisches [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) mit `transportMediumName=id`  zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-2)
+| GET    | /api/transport/fuel        | Gibt Liste aller verfügbaren [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-3)
+| GET    | /api/transport/fuel/{id}   | Gibt Liste aller verfügbaren [Treibstoff](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff)-Varianten für ein spezifisches [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) mit `transportMediumName=id`  zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-4)
 
 # GET /api/transport
 ## API Request
@@ -138,7 +138,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON Array | Liste aller verfügbarer [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) für dieses TransportMedium   | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-1)  |
+| -   | JSON Array | Liste aller verfügbarer [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) für dieses TransportMedium   | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-2)  |
 
 #### Beispiel Response Body
 ```json
@@ -190,7 +190,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON Array  | Liste aller verfügbarer [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff)    | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-2)  |
+| -   | JSON Array  | Liste aller verfügbarer [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff)    | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-3)  |
 
 #### Beispiel Response Body
 ```json
@@ -238,7 +238,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON Array | Liste aller verfügbarer [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) für dieses TransportMedium   | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-3)  |
+| -   | JSON Array | Liste aller verfügbarer [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) für dieses TransportMedium   | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-4)  |
 
 #### Beispiel Response Body
 ```json
