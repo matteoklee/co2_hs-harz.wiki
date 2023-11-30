@@ -73,7 +73,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON Array  | Liste aller verfügbarer [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe)    | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint/_edit#beispiel-response-body-1)  |
+| -   | JSON Array  | Liste aller verfügbarer [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe)    | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-1)  |
 
 #### Beispiel Response Body
 ```json
@@ -138,7 +138,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON Array | Liste aller verfügbarer [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) für dieses TransportMedium   | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint/_edit#beispiel-response-body-1)  |
+| -   | JSON Array | Liste aller verfügbarer [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) für dieses TransportMedium   | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-1)  |
 
 #### Beispiel Response Body
 ```json
@@ -190,7 +190,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON Array  | Liste aller verfügbarer [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff)    | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint/_edit#beispiel-response-body-2)  |
+| -   | JSON Array  | Liste aller verfügbarer [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff)    | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-2)  |
 
 #### Beispiel Response Body
 ```json
@@ -238,7 +238,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON Array | Liste aller verfügbarer [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) für dieses TransportMedium   | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint/_edit#beispiel-response-body-3)  |
+| -   | JSON Array | Liste aller verfügbarer [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) für dieses TransportMedium   | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-3)  |
 
 #### Beispiel Response Body
 ```json
