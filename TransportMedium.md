@@ -1,6 +1,6 @@
 # Was ist ein TransportMedium
 Als **Transportmedium** bezeichnen wir das Verkehrsmittel, mit welchem gereist wird. <br> 
-Als Request-Objekt besteht es aus folgenden drei Eigenschaften ([Genauere Angaben](#erlaubte_angaben)):
+Als Request-Objekt besteht es aus folgenden drei Eigenschaften ([Genauere Angaben](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#erlaubte-angaben)):
 1. Name _(PKW, Bus, Bahn, etc...)_
 1. Größe _(Klein, Mittel, Groß)_
 1. Treibstoff _(Diesel, Benzin, etc...)_ <br>
