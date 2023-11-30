@@ -1,14 +1,15 @@
 # Was ist ein TransportMedium
 Als **Transportmedium** bezeichnen wir das Verkehrsmittel, mit welchem gereist wird. <br> 
 Als Request-Objekt besteht es aus folgenden drei Eigenschaften ([Genauere Angaben](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#erlaubte-angaben)):
-1. Name _(PKW, Bus, Bahn, etc...)_
+1. Name _(1, 2, PKW, Bus, etc...)_
 1. Größe _(Klein, Mittel, Groß)_
 1. Treibstoff _(Diesel, Benzin, etc...)_ <br>
 
 Als Response-Objekt kommen die Eigenschaften... <br>
-4. Dateiname <br>
-5. Verbrauch _(Treibstoffverbrauch)_ <br>
-dazu. Siehe hierfür die [Transport API](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)
+* ID
+* Dateiname
+* Verbrauch _(Treibstoffverbrauch)_
+dazu. Siehe hierfür die Beispiele der [Transport API](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)
 
 Das Objekt `TransportMedium` ist für die Berechnung des CO2-Ausstoßes unerlässlich. Mithilfe dieses Objekts werden dem Backend alle erforderlichen Informationen geliefert, um aus dem Datensatz von Verkehrsmitteln das richtige auszuwählen.
 
