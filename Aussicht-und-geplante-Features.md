@@ -6,9 +6,17 @@
 
 ## Sicherheit
 * API Authentisierung / Autorisierung
+
+---
+
+# Aussicht
+## API
++ _Auf Google Maps Routes API wechseln?_
+
+## Sicherheit
 * _Rate Limits für begrenzte / kostenpflichtige Features?_
-* _Datenschutz?_
+* _Datenschutz?_ 
 
 ## Feature
 * Nutzer(Clan)-Anmeldung
-* Einsparungsranking 
+* Einsparungsranking
