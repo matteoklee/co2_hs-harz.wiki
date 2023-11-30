@@ -49,8 +49,8 @@ Eher als Verkehrsmittel-Typ zu verstehen, muss für `transportMediumName` entwed
 |:----:|------------------|
 |  0   | Default |
 |  1   | Pkw, Car |
-|  2   | Buslinie |
-|  3   | Busreise |
+|  2   | Buslinie, bus_public |
+|  3   | Busreise, bus_tour |
 |  4   | Zug, Train |
 |  5   | Fahrrad, Bike |
 |  6   | Fussgaenger, Fuß, Foot |
