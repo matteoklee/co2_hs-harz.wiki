@@ -1,9 +1,9 @@
 # Was ist ein TransportMedium
 Als **Transportmedium** bezeichnen wir das Verkehrsmittel, mit welchem gereist wird. <br> 
 Als Request-Objekt besteht es aus folgenden drei Eigenschaften ([Genauere Angaben](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#erlaubte-angaben)):
-1. Name _(1, 2, PKW, Bus, etc...)_
-1. Größe _(Klein, Mittel, Groß)_
-1. Treibstoff _(Diesel, Benzin, etc...)_ <br>
+1. [Name](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#name) _(1, 2, PKW, Bus, etc...)_
+1. [Größe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) _(Klein, Mittel, Groß)_
+1. [Treibstoff](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) _(Diesel, Benzin, etc...)_ <br>
 
 Als Response-Objekt kommen die Eigenschaften... <br>
 * ID
