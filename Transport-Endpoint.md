@@ -25,42 +25,26 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| transportMedia   | JSON Array  | Liste aller verfügbarer Transportmedien    | JSON  |
+| -   | JSON Array  | Liste aller verfügbarer Transportmedien    | JSON  |
 
 #### Beispiel Response Body
 ```json
 [
     {
-        "transportMediumEntity":{
-            "transportMediumId":152,
-            "transportMediumFileName":"Pkw_PHEV_Otto_gross_DE_2020_50.htm.htm",
-            "transportMediumName":"Pkw",
-            "transportMediumSize":"LARGE",
-            "transportMediumFuel":"PHEV_OTTO",
-            "transportMediumConsumption":0.069517
-        },
         "transportMediumConsumption":0.069517,
         "transportMediumFileName":"Pkw_PHEV_Otto_gross_DE_2020_50.htm.htm",
         "transportMediumName":"Pkw",
         "transportMediumFuel":"PHEV_OTTO",
-        "transportMediumSize":"LARGE","transportMediumId":152
+        "transportMediumSize":"LARGE",
+        "transportMediumId":152
     },
     {
-        "transportMediumEntity":{
-            "transportMediumId":153,
-            "transportMediumFileName":"Pkw_Diesel_mittel_DE_2020_Basis.htm.htm",
-            "transportMediumName":"Pkw",
-            "transportMediumSize":"MEDIUM",
-            "transportMediumFuel":"DIESEL",
-            "transportMediumConsumption":0.13505
-        },
         "transportMediumConsumption":0.13505,
         "transportMediumFileName":"Pkw_Diesel_mittel_DE_2020_Basis.htm.htm",
         "transportMediumName":"Pkw",
         "transportMediumFuel":"DIESEL",
         "transportMediumSize":"MEDIUM",
         "transportMediumId":153
-    },
-    ...
+    }
 ]
 ```
