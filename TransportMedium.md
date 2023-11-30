@@ -8,7 +8,7 @@ Als Request-Objekt besteht es aus folgenden drei Eigenschaften ([Genauere Angabe
 Als Response-Objekt kommen die Eigenschaften... <br>
 * ID
 * Dateiname
-* Verbrauch _(Treibstoffverbrauch)_
+* Verbrauch _(Treibstoffverbrauch)_ <br>
 dazu. Siehe hierfür die Beispiele der [Transport API](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)
 
 Das Objekt `TransportMedium` ist für die Berechnung des CO2-Ausstoßes unerlässlich. Mithilfe dieses Objekts werden dem Backend alle erforderlichen Informationen geliefert, um aus dem Datensatz von Verkehrsmitteln das richtige auszuwählen.
