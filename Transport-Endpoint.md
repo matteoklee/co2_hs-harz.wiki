@@ -215,3 +215,50 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
    }
 ]
 ```
+
+# GET /api/transport/fuel{id}
+## API Request
+Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
+
+### Path Parameters
+| Parameter | Typ      | Beschreibung          | Beispiel    |
+|:---------:|:--------:|-----------------------|-------------|
+| id        | String/Integer | Name oder ID des geforderten [TransportMediums](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) | zug |
+
+### Header
+> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
+
+### Body
+Diese Methode erfordert keinen Request-Body
+
+## API Response
+Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** eine Liste mit allen, für dieses TransportMedium verfügbaren [Treibstoffen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) zurückgeben.
+
+### Response Body
+
+| KEY              | Type    |Beschreibung           | Beispiele                |
+|:----------------:|:-------:|-----------------------|--------------------------|
+| -   | JSON Array | Liste aller verfügbarer [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) für dieses TransportMedium   | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint/_edit#beispiel-response-body-3)  |
+
+#### Beispiel Response Body
+```json
+[
+   {
+      "transportMediumFuelId":2,
+      "transportMediumFuelAliases":
+         [
+            "Diesel"
+         ],
+      "transportMediumFuelName":"DIESEL"
+   }, 
+   {
+      "transportMediumFuelId":5,
+      "transportMediumFuelAliases":
+         [
+            "Elektro",
+            "Electric"
+         ],
+      "transportMediumFuelName":"ELECTRIC"
+   }
+]
+```
