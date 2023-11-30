@@ -30,10 +30,10 @@ Eher als Verkehrsmittel-Typ zu verstehen, muss für `transportMediumName` entwed
 |  0   | Default |
 |  1   | Pkw, Car |
 |  2   | Buslinie |
-|  2   | Busreise |
-|  3   | Zug, Train |
-|  4   | Fahrrad, Bike |
-|  5   | Fussgaenger, Fuß, Foot |
+|  3   | Busreise |
+|  4   | Zug, Train |
+|  5   | Fahrrad, Bike |
+|  6   | Fussgaenger, Fuß, Foot |
 
 ## Größe
 Für `transportMediumSize` muss entweder die **ID** oder einer der **erlauben Bezeichner** der Größe angegeben werden:
