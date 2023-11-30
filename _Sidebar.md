@@ -1,8 +1,8 @@
 # Inhalt
-1. Endpunkte
-   1. Emission
-   1. Transport
-       1. TransportMedium
-       2. API Endpunkt
+1. [Endpunkte](https://github.com/matteoklee/co2_hs-harz/wiki/API-Endpunkte)
+   1. [Emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)
+   1. [Transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-API)
+       1. [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium)
+       2. [API Endpunkt](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)
    1. Attraction
 1. Aussicht und geplante Features
