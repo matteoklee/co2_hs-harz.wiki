@@ -3,9 +3,9 @@ Ziel ist es, eine [REST API](https://de.wikipedia.org/wiki/Representational_Stat
 
 ## Inhalt
 1. [Endpunkte](https://github.com/matteoklee/co2_hs-harz/wiki/API-Endpunkte) <br>
- 1.1. [Emission]() <br>
- 1.2. [Transport]() <br>
- 1.3. [Attraction]() <br>
+ 1.1. [Emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint) <br>
+ 1.2. [Transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint) <br>
+ 1.3. [Attraction](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint) <br>
 
 2. [Aussicht und Geplante Features]()
 
