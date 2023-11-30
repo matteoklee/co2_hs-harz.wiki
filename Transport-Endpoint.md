@@ -1,4 +1,5 @@
-Dieser API Endpunkt stellt Funktionen zur Abfrage der Transportmedien zur Verfügung.
+Dieser API Endpunkt stellt Funktionen zur Abfrage der [Transportmedien](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) zur Verfügung.
+Für nähere Informationen zum Objekt `TransportMedium` siehe [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium)
 
 > 🌐 http://217.160.66.229:8080/api/transport
 
@@ -8,7 +9,7 @@ Dieser API Endpunkt stellt Funktionen zur Abfrage der Transportmedien zur Verfü
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
-| GET    | /api/transport        | Gibt ein Array aller verfügbaren Transportmedien zurück | - | [JSON](#response-body)                      |
+| GET    | /api/transport        | Gibt eine Liste aller verfügbaren [Transportmedien](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) zurück | - | [JSON](#response-body)                      |
 
 
 
