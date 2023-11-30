@@ -10,7 +10,7 @@ Als Response-Objekt kommen die Eigenschaften... <br>
 * Dateiname
 * Verbrauch _(Treibstoffverbrauch)_
 
-dazu. Siehe hierfür die Beispiele der [Transport API](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)
+dazu. Siehe hierfür die Beispiele der [Transport API](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body)
 
 Das Objekt `TransportMedium` ist für die Berechnung des CO2-Ausstoßes unerlässlich. Mithilfe dieses Objekts werden dem Backend alle erforderlichen Informationen geliefert, um aus dem Datensatz von Verkehrsmitteln das richtige auszuwählen.
 
