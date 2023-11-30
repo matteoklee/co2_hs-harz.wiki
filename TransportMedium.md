@@ -1,9 +1,13 @@
 # Was ist ein TransportMedium
 Als **Transportmedium** bezeichnen wir das Verkehrsmittel, mit welchem gereist wird. <br> 
-Es besteht aus folgenden drei Eigenschaften ([Genauere Angaben]()):
+Als Request-Objekt besteht es aus folgenden drei Eigenschaften ([Genauere Angaben](#erlaubte_angaben)):
 1. Name _(PKW, Bus, Bahn, etc...)_
 1. Größe _(Klein, Mittel, Groß)_
 1. Treibstoff _(Diesel, Benzin, etc...)_ <br>
+
+Als Response-Objekt kommen die Eigenschaften...
+4. Dateiname
+5. Verbrauch _(Treibstoffverbrauch)_
 
 Das Objekt `TransportMedium` ist für die Berechnung des CO2-Ausstoßes unerlässlich. Mithilfe dieses Objekts werden dem Backend alle erforderlichen Informationen geliefert, um aus dem Datensatz von Verkehrsmitteln das richtige auszuwählen.
 
