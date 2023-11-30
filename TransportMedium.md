@@ -13,13 +13,26 @@ Als Response-Objekt kommen die Eigenschaften... <br>
 dazu. Siehe hierfür die Beispiele der [Transport API](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body)
 
 Das Objekt `TransportMedium` ist für die Berechnung des CO2-Ausstoßes unerlässlich. Mithilfe dieses Objekts werden dem Backend alle erforderlichen Informationen geliefert, um aus dem Datensatz von Verkehrsmitteln das richtige auszuwählen.
+Als Response-Objekt liefert es dem Frontend Informationen zu den im Backend verwendeten Daten.
 
-#### Beispiel-Objekt
+#### Beispiel Request-Objekt
 ``` json
 {
     "transportMediumName": "Pkw",
     "transportMediumSize": "gross",
     "transportMediumFuel": "diesel"
+}
+```
+
+#### Beispiel Response-Objekt
+``` json
+{
+    "transportMediumConsumption":0.13505,
+    "transportMediumFileName":"Pkw_Diesel_mittel_DE_2020_Basis.htm.htm",
+    "transportMediumName":"Pkw",
+    "transportMediumFuel":"DIESEL",
+    "transportMediumSize":"MEDIUM",
+    "transportMediumId":153
 }
 ```
 
