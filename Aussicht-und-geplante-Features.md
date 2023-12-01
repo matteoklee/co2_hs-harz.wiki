@@ -3,6 +3,8 @@
 ## API
 * GET transport/name Method - Liste aller TransportMediumNames
 * Emission Custom Consumption / Custom TransportMedium
+* Vergleichswerte
+* User Login
 
 ## Sicherheit
 * API Authentisierung / Autorisierung
