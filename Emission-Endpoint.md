@@ -40,7 +40,7 @@ Folgende Wertepaare werden im Request Body benötigt:
         "transportMediumName":"Pkw", 
         "transportMediumSize":"gross",  
         "transportMediumFuel":2 
-    },
+    }
 }
 ```
 
