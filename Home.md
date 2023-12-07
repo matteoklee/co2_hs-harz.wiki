@@ -4,9 +4,12 @@ Ziel ist es, eine [REST API](https://de.wikipedia.org/wiki/Representational_Stat
 # Inhalt
 1. [Objekte]()
    1. [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) 
+   1. [Group](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppen-Objekt)
+   1. [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt)
 1. [Endpunkte](https://github.com/matteoklee/co2_hs-harz/wiki/API-Endpunkte)
    1. [Emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)
    1. [Transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)
+   1. [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint)
    1. [Attraction](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint)
 1. [Aussicht und geplante Features](https://github.com/matteoklee/co2_hs-harz/wiki/Aussicht-und-Geplante-Features)
 
