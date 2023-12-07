@@ -89,7 +89,7 @@ Folgende Wertepaare werden im Request Body benötigt:
 |startLocation     | String | -            | Name des Startorts                     | "Magdeburg"           |
 |endLocation       | String | -            | Name des Zielorts                      | "Wernigerode"         |
 |transportMediumDTO| JSON   | -            | Das verwendete [Transportmedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) Request-Objekt | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#beispiel-request-objekt) |
-|groupEmissionDTO       | JSON | -            | Emissionswert aus der [Emission API](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)-Anfrage mit `transportMediumDTO` und Gruppen-Credentials  | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#beispiel-objekt)         |
+|groupEmissionDTO       | JSON | -            | Emissionswert aus der [Emission API](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)-Anfrage und Gruppen-Credentials  | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#beispiel-objekt)         |
 
 <br>
 
