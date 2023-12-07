@@ -1,5 +1,5 @@
 Dieser API Endpunkt stellt Funktionen zur Speicherung und Abfrage von [Gruppenemissionen](https://as2.ftcdn.net/v2/jpg/00/89/02/67/1000_F_89026793_eyw5a7WCQE0y1RHsizu41uhj7YStgvAA.jpg) zur Verfügung.
-Für nähere Informationen zum Objekt `Group` oder `GroupEmission` siehe [Group Objekt](https://as2.ftcdn.net/v2/jpg/00/89/02/67/1000_F_89026793_eyw5a7WCQE0y1RHsizu41uhj7YStgvAA.jpg), bzw. [GroupEmission Objekt](https://as2.ftcdn.net/v2/jpg/00/89/02/67/1000_F_89026793_eyw5a7WCQE0y1RHsizu41uhj7YStgvAA.jpg)
+Für nähere Informationen zum Objekt `Group` oder `GroupEmission` siehe [Gruppen Objekt](https://as2.ftcdn.net/v2/jpg/00/89/02/67/1000_F_89026793_eyw5a7WCQE0y1RHsizu41uhj7YStgvAA.jpg), bzw. [Gruppenemission Objekt](https://as2.ftcdn.net/v2/jpg/00/89/02/67/1000_F_89026793_eyw5a7WCQE0y1RHsizu41uhj7YStgvAA.jpg)
 
 > 🌐 http://217.160.66.229:8080/api/groupEmission
 
