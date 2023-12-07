@@ -15,6 +15,8 @@ Für nähere Informationen zum Objekt `TransportMedium` siehe [TransportMedium](
 | GET    | /api/transport/fuel        | Gibt Liste aller verfügbaren [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-3)
 | GET    | /api/transport/fuel/{id}   | Gibt Liste aller verfügbaren [Treibstoff](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff)-Varianten für ein spezifisches [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) mit `transportMediumName=id`  zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-4)
 
+---
+
 # GET /api/transport
 ## API Request
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
@@ -55,6 +57,8 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
     }
 ]
 ```
+
+---
 
 # GET /api/transport/size
 ## API Request
@@ -116,6 +120,8 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 ]
 ```
 
+---
+
 # GET /api/transport/size{id}
 ## API Request
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
@@ -173,6 +179,8 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 ]
 ```
 
+---
+
 # GET /api/transport/fuel
 ## API Request
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
@@ -215,6 +223,8 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
    }
 ]
 ```
+
+---
 
 # GET /api/transport/fuel{id}
 ## API Request
