@@ -25,7 +25,7 @@ Alle nachfolgenden Endpunkte sind aktuell unter dieser URL erreichbar: <br>
       * [[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuel) <br>
       * [/{id}](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuelid) <br>
          * [[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuelid) <br>
-* [/group](https://as2.ftcdn.net/v2/jpg/00/89/02/67/1000_F_89026793_eyw5a7WCQE0y1RHsizu41uhj7YStgvAA.jpg) <br>
+* [/group]() <br>
 * [/groupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint) <br>
      * [[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#get-apigroupemission) <br>
      * [[POST]](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#post-apigroupemission) <br>
