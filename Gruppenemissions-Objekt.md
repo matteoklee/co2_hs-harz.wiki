@@ -12,6 +12,16 @@ Ein GroupEmissionDTO hat folgende Eigenschaften:
 | groupSize | Integer | Anzahl Reisende in der Gruppe | 4 |
 | groupEmission | Double | Ausgestoßene Menge CO2 in Kilogramm | 37 |
 
+#### Beispiel
+```json
+{
+   "groupEmission": 37.789958586960005,
+   "groupEmissionNickName": "Test",
+   "groupEmissionPassPhrase": "1234",
+   "groupEmissionSize": 3
+}
+```
+
 ## Als Response-Objekt
 
 Eine Gruppenemission hat folgende Eigenschaften:
