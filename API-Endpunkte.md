@@ -8,3 +8,4 @@ Alle nachfolgenden Endpunkte sind aktuell unter dieser URL erreichbar: <br>
 | /api/[emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpunkt)   | Berechnung der CO2 Emission
 | /api/[transport]()  | Abfrage von Transportmitteln, Treibstoff, etc.
 | /api/[attractions](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpunkt)| Abfrage und Verwaltung von Attraktionen
+| /api/[group](https://as2.ftcdn.net/v2/jpg/00/89/02/67/1000_F_89026793_eyw5a7WCQE0y1RHsizu41uhj7YStgvAA.jpg)| Abfrage und Verwaltung von Attraktionen
