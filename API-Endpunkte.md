@@ -33,5 +33,5 @@ Alle nachfolgenden Endpunkte sind aktuell unter dieser URL erreichbar: <br>
      * [[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#find-all-existing-attractions---get-apiattractions) <br>
      * [/{id}](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#find-an-attraction-by-id---get-apiattractionsid)<br>
         * [[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#find-an-attraction-by-id---get-apiattractionsid) <br>
-     * [POST](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#create-an-attraction---post-apiattractions) <br>
-     * [PUT](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#update-an-attraction---put-apiattractions) <br>
+     * [[POST]](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#create-an-attraction---post-apiattractions) <br>
+     * [[PUT]](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#update-an-attraction---put-apiattractions) <br>
