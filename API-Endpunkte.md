@@ -11,7 +11,7 @@ Alle nachfolgenden Endpunkte sind aktuell unter dieser URL erreichbar: <br>
 | /api/[group]()| Abfrage und Verwaltung von Gruppen
 | /api/[groupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint)| Speichern und Abfragen von Gruppenemissionen
 
-## Auf einen Blick
+## API Tree
 [/api](https://github.com/matteoklee/co2_hs-harz/wiki/API-Endpunkte) <br>
 * [/emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint) <br>
    * [[POST]](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint#post-apiemission) <br>
