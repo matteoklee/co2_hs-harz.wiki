@@ -84,3 +84,19 @@ Für `transportMediumFuel` muss entweder die **ID** oder einer der **erlauben Be
 |  5   | Elektro, Electric |
 |  6   | Erdgas, CNG |
 |  7   | Autogas, LPG |
+
+# Valide Kombinationen
+Der aktuell verwendete Datensatz erlaubt nur insgesamt 23 verschiedene Transportmedien (von theoretisch 126). Diese Differenz existiert, da die meisten Größenvarianten und Treibstoffvarianten nur auf den PKW anwendbar sind. <br>
+Hier ist eine Liste der aktuell verfügbaren Größen- und Treibstoffvarianten zu den jeweiligen Verkehrsmittelnamen:
+
+> ℹ️ ✔️ bedeutet, diese Kombination existiert mit der Größenvariante Default (0).
+
+|  Name / Fuel ->       | Default (0) | Benzin (1) | Diesel (2) | PHEV_Diesel (3) | PHEV_Otto (4) | Elektro (5) | Erdgas (6) | Autogas (7) |
+|:---------------------:|:-----------:|:----------:|:----------:|:---------------:|:-------------:|:-----------:|:----------:|:-----------:|
+| Default (0)           | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Pkw (1)               | ❌ | klein, mittel, groß | klein, mittel, groß | klein, mittel, groß | klein, mittel, groß | klein, mittel | ❌ | mittel |
+| Buslinie (2)          | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ | ✔️ | ❌ | ❌ |
+| Busreise (3)          | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Zug (4)               | ❌ | ❌ | ✔️ | ❌ | ❌ | ✔️ | ❌ | ❌ | ❌ |
+| Fahrrad (5)           | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✔️ |
+| Fussgaenger (6)       | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✔️ |
