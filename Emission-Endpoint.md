@@ -11,6 +11,7 @@ Nachfolgender Artikel erfordert Kenntnis über das [TransportMedium](https://git
 
 
 # POST /api/emission
+Berechnet die CO2-Emission für die Strecke zwischen zwei Orten für ein bestimmtes Transportmedium
 ## API Request
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
