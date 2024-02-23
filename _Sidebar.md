@@ -7,5 +7,6 @@
    1. [Emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)
    1. [Transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)
    1. [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint)
+   1. [Statistics](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)
    1. [Attraction](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint)
 1. [Aussicht und geplante Features](https://github.com/matteoklee/co2_hs-harz/wiki/Aussicht-und-Geplante-Features)
