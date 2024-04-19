@@ -16,7 +16,7 @@ Berechnet die CO2-Emission für die Strecke zwischen zwei Orten für ein bestimm
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
 ### Header
-> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
+Diese Methode erwartet keine besonderen Header
 
 ### Body
 Folgende Wertepaare werden im Request Body benötigt:
