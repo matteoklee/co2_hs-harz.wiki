@@ -2,6 +2,8 @@
 Wir bieten die Option Emissionen einer [Gruppe](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppen-Objekt) zu speichern. Eine Gruppenemission stellt dabei die Emission dieser Reisegruppe auf einer gewählten Route dar und wird zur Berechnung der Emissionswertung genutzt. <br>
 Die Emissionswertung kann in Zukunft für ein Prämienprogramm genutzt werden. Aktuell besteht noch keine Möglichkeit zur Validierung dieser Emissionen und beruht auf Vertrauen in den Nutzer. <br> <br>
 
+> ⚠️ Diese Dokumentation ist veraltet.
+
 ## Als Request-Objekt (groupEmissionDTO)
 
 Ein GroupEmissionDTO hat folgende Eigenschaften:
