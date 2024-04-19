@@ -76,7 +76,7 @@ Folgende Wertepaare werden im Request Body benötigt:
 
 #### Beispiel Request Body:
 
-> ℹ️ Für `password` sollte in jedem Fall ein **sicheres, zufallsgeneriertes** Passwort verwendet werden! Nutze ggf. einen [Online-Passwort-Generator](https://1password.com/password-generator/). Passwörter sollten entweder mit Stift und Papier, oder in einem [Passwortmanager](https://keepass.info/) gespeichert werden. Ein System zum zurücksetzen von Passwörtern ist **nicht** vorgesehen und muss individuell von einem Admin durchgeführt werden!
+> ℹ️ Für `password` sollte in jedem Fall ein **sicheres, zufallsgeneriertes** Passwort verwendet werden! Nutze ggf. einen [Online-Passwort-Generator](https://1password.com/password-generator/). Passwörter sollten entweder mit Stift und Papier, oder in einem [Passwortmanager](https://keepass.info/) gespeichert werden. Ein System zum Zurücksetzen von Passwörtern ist **nicht** vorgesehen und muss individuell von einem Admin durchgeführt werden!
 
 ```json
 {
