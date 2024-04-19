@@ -8,8 +8,8 @@ Dieser API Endpunkt stellt Funktionen zur Registrierung und Abfrage von Nutzerko
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
-| GET    | /api/private/users | Gibt Liste aller gespeicherten Nutzerkonten (zensiert) zurück | - | [JSON]()
-| POST   | /api/private/register | Registriert ein neues Nutzerkonto | [JSON]() | [JSON]() 
+| GET    | /api/private/users | Gibt Liste aller gespeicherten Nutzerkonten (zensiert) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint#beispiel-response-body)
+| POST   | /api/private/register | Registriert ein neues Nutzerkonto | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint#beispiel-request-body) | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint#beispiel-response-body-1) 
 
 ---
 
@@ -35,7 +35,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON Array  | Liste aller gespeicherten Nutzerkonten | [JSON]()  |
+| -   | JSON Array  | Liste aller gespeicherten Nutzerkonten | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint#beispiel-response-body)  |
 
 #### Beispiel Response Body
 ```json
@@ -93,7 +93,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON | Erzeugtes Nutzerkonto (zensiert) | [JSON]()  |
+| -   | JSON | Erzeugtes Nutzerkonto (zensiert) | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint#beispiel-response-body-1)  |
 
 #### Beispiel Response Body
 ```json
