@@ -3,8 +3,6 @@ Für nähere Informationen zum Objekt `Group` oder `GroupEmission` siehe [Gruppe
 
 > 🌐 http://217.160.66.229:8080/api/groupEmission
 
-> ⚠️ Dieser Endpunkt ist zum aktuellen Zeitpunkt unvollständig und unterliegt Änderungen.
-
 # Methoden
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
@@ -19,7 +17,10 @@ Für nähere Informationen zum Objekt `Group` oder `GroupEmission` siehe [Gruppe
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
 ### Header
-> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
+Zur Autorisation wird ein gültiger JWT-Bearer-Token benötigt.
+Folgende Header Values werden erwartet:
+| Key | Value | Beispiel |
+| Authorization | Bearer ... | "Bearer eyJh...xkuA"
 
 ### Body
 Diese Methode erfordert keinen Request-Body
@@ -34,41 +35,19 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 | -   | JSON Array  | Liste aller gespeicherten Gruppenemissionen    | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body-1)  |
 
 #### Beispiel Response Body
-> ⚠️ Aktueller Stand! Dieses Response Entity wird noch überarbeitet und anonymisiert!
 ```json
 [
    {
-      "groupEmissionEntity": {
-          "groupEmissionId": 8,
-          "groupEmissionStartLocation": "Goslar",
-          "groupEmissionEndLocation": "Berlin",
-          "groupEmissionCustomTransportMedium": false,
-          "groupEmissionTransportMediumId": 211,
-          "group": {
-              "groupId": 3,
-              "groupNickName": "Test",
-              "groupPassPhrase": "1234",
-              "groupSize": 3
-          },
-          "groupEmission": 37.789958586960005,
-          "groupEmissionScore": 0.0,
-          "groupEmissionCreateDate": "2023-12-07T18:02:11.483+00:00"
-      },
-      "groupEmissionId": 8,
-      "groupEmissionStartLocation": "Goslar",
-      "groupEmissionEndLocation": "Berlin",
-      "groupEmissionCustomTransportMedium": false,
-      "groupEmissionTransportMediumId": 211,
-      "group": {
-          "groupId": 3,
-          "groupNickName": "Test",
-          "groupPassPhrase": "1234",
-          "groupSize": 3
-      },
-      "groupEmissionScore": 0.0,
-      "groupEmissionCreateDate": "2023-12-07T18:02:11.483+00:00",
-      "groupEmission": 37.789958586960005
-   }
+        "groupEmissionId": 1,
+        "groupEmissionStartLocation": "Goslar",
+        "groupEmissionEndLocation": "Berlin",
+        "groupEmissionCustomTransportMedium": false,
+        "groupEmissionTransportMediumId": 13,
+        "groupId": 1,
+        "groupEmission": 37.789958586960005,
+        "groupEmissionScore": 0.0,
+        "groupEmissionCreateDate": "2024-04-19T12:56:32.024+00:00"
+    }
 ]
 ```
 
