@@ -111,35 +111,14 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 > ⚠️ Aktueller Stand! Dieses Response Entity wird noch überarbeitet und anonymisiert!
 ```json
 {
-    "groupEmissionEntity": {
-        "groupEmissionId": 8,
-        "groupEmissionStartLocation": "Goslar",
-        "groupEmissionEndLocation": "Berlin",
-        "groupEmissionCustomTransportMedium": false,
-        "groupEmissionTransportMediumId": 211,
-        "group": {
-            "groupId": 3,
-            "groupNickName": "Test",
-            "groupPassPhrase": "1234",
-            "groupSize": 3
-        },
-        "groupEmission": 37.789958586960005,
-        "groupEmissionScore": 0.0,
-        "groupEmissionCreateDate": "2023-12-07T18:02:11.483+00:00"
-    },
-    "groupEmissionId": 8,
+    "groupEmissionId": 2,
     "groupEmissionStartLocation": "Goslar",
     "groupEmissionEndLocation": "Berlin",
     "groupEmissionCustomTransportMedium": false,
-    "groupEmissionTransportMediumId": 211,
-    "group": {
-        "groupId": 3,
-        "groupNickName": "Test",
-        "groupPassPhrase": "1234",
-        "groupSize": 3
-    },
+    "groupEmissionTransportMediumId": 13,
+    "groupId": 1,
+    "groupEmission": 37.789958586960005,
     "groupEmissionScore": 0.0,
-    "groupEmissionCreateDate": "2023-12-07T18:02:11.483+00:00",
-    "groupEmission": 37.789958586960005
+    "groupEmissionCreateDate": "2024-04-19T13:03:56.755+00:00"
 }
 ```
