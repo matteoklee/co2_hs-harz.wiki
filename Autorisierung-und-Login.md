@@ -15,7 +15,7 @@ Mit den Anmeldedaten des Nutzerkontos, wird der [Login-Endpunkt]() aufgerufen, w
 
 #### Beispiel Token:
 
-`eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsInJvbGVzIjoiQURNSU4iLCJpYXQiOjE3MTM1MzEyODksImV4cCI6MTcxMzUzODQ4OX0.ZITVhEseV9P8emDW9RnarKIAetglvLlUapyv5u2Szk-UtUpkR8uCLB75eshEmynjZbH_F6e_lrXh2JS4IsxkuA`
+`eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsInJvbGVzIjoiQURNSU4iLCJpYXQiOjE3MTM1MzEyODksImV4cCI6MTcxMzUzODQ4OX0...`
 
 Dieser Token wird dem `Authorization`-Key im Anfrageheader zugewiesen.
 Dabei ist zu beachten, dass der Token von dem Prefix `Bearer ` (mit Leerzeichen am Ende) angeführt werden muss.
