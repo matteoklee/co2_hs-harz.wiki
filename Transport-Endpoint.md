@@ -22,7 +22,7 @@ Für nähere Informationen zum Objekt `TransportMedium` siehe [TransportMedium](
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
 ### Header
-> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
+Diese Methode erwartet keine besonderen Header.
 
 ### Body
 Diese Methode erfordert keinen Request-Body
@@ -65,7 +65,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
 ### Header
-> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
+Diese Methode erwartet keine besonderen Header.
 
 ### Body
 Diese Methode erfordert keinen Request-Body
@@ -132,7 +132,7 @@ Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage 
 | id        | String/Integer | Name oder ID des geforderten [TransportMediums](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) | car |
 
 ### Header
-> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
+Diese Methode erwartet keine besonderen Header.
 
 ### Body
 Diese Methode erfordert keinen Request-Body
@@ -186,7 +186,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
 ### Header
-> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
+Diese Methode erwartet keine besonderen Header.
 
 ### Body
 Diese Methode erfordert keinen Request-Body
@@ -236,7 +236,7 @@ Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage 
 | id        | String/Integer | Name oder ID des geforderten [TransportMediums](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) | zug |
 
 ### Header
-> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
+Diese Methode erwartet keine besonderen Header.
 
 ### Body
 Diese Methode erfordert keinen Request-Body
