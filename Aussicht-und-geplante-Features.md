@@ -3,11 +3,11 @@
 ## API
 - [ ] GET transport/name Method - Liste aller TransportMediumNames
 - [x] Emission Custom Consumption / Custom TransportMedium
-- [ ] Vergleichswerte
+- [x] Vergleichswerte
 - [ ] User Login
 
 ## Sicherheit
-- [ ] API Authentisierung / Autorisierung
+- [x] API Authentisierung / Autorisierung
 
 ---
 
@@ -17,7 +17,7 @@
 
 ## Sicherheit
 - [ ] _Rate Limits für begrenzte / kostenpflichtige Features?_
-- [ ] _Datenschutz?_ 
+- [x] _Datenschutz?_ 
 
 ## Feature
 - [ ] Nutzer(Clan)-Anmeldung
