@@ -19,8 +19,10 @@ Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage 
 ### Header
 Zur Autorisation wird ein gültiger JWT-Bearer-Token benötigt.
 Folgende Header Values werden erwartet:
+
 | Key | Value | Beispiel |
-| Authorization | Bearer ... | "Bearer eyJh...xkuA"
+|:---:|-------|----------|
+| Authorization | Bearer ... | "Bearer eyJh...xkuA" |
 
 ### Body
 Diese Methode erfordert keinen Request-Body
