@@ -1,6 +1,7 @@
 Dieser API Endpunkt stellt Funktionen zur Registrierung und Abfrage von Nutzerkonten zur Verfügung.
 
 > 🌐 http://217.160.66.229:8080/api/private/users
+
 > 🌐 http://217.160.66.229:8080/api/private/register
 
 # Methoden
