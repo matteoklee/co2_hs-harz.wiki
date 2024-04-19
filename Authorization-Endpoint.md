@@ -38,7 +38,8 @@ Folgende Wertepaare werden im Request Body benötigt:
 ```
 
 ## API Response
-Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** den erzeugten Bearer-Token zurückgeben.
+Die API wird, sofern kein Fehler aufgetreten ist und die Nutzerdaten valide sind, mit dem Response Code **200 - OK** den erzeugten Bearer-Token zurückgeben.
+Sollten Nutzername und Passwort keinem Nutzerkonto zugeordnet werden können, wird `401 - Unauthorized` zurückgegeben und der fehlgeschlagene Anmeldeversuch dokumentiert.
 
 ### Response Body
 
