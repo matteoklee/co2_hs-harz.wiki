@@ -2,6 +2,7 @@ Dieser API Endpunkt stellt Funktionen zur Speicherung und Abfrage von [Gruppenem
 Für nähere Informationen zum Objekt `Group` oder `GroupEmission` siehe [Gruppen Objekt](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppen-Objekt), bzw. [Gruppenemission Objekt](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt)
 
 > 🌐 http://217.160.66.229:8080/api/groupEmission
+
 > 🌐 http://217.160.66.229:8080/api/private/groupEmission
 
 # Methoden
