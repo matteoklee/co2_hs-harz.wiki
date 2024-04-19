@@ -62,7 +62,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
 ### Header
-> ⚠️ In späteren Versionen, wird hier ein Autorisierungsnachweis nötig sein.
+Diese Methode erwartet keine besonderen Header.
 
 ### Body
 Folgende Wertepaare werden im Request Body benötigt:
@@ -108,7 +108,6 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 | -   | JSON | Erzeugtes [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#als-response-objekt)-Objekt    | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#beispiel-objekt-1)  |
 
 #### Beispiel Response Body
-> ⚠️ Aktueller Stand! Dieses Response Entity wird noch überarbeitet und anonymisiert!
 ```json
 {
     "groupEmissionId": 2,
