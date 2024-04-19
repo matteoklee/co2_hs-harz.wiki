@@ -25,7 +25,7 @@ Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage 
 Diese Methode erwartet keine besonderen Header.
 
 ### Body
-Diese Methode erfordert keinen Request-Body
+Diese Methode erfordert keinen Request-Body.
 
 ## API Response
 Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** eine Liste mit allen verfügbaren Transportmedien zurückgeben.
@@ -68,7 +68,7 @@ Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage 
 Diese Methode erwartet keine besonderen Header.
 
 ### Body
-Diese Methode erfordert keinen Request-Body
+Diese Methode erfordert keinen Request-Body.
 
 ## API Response
 Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** eine Liste mit allen verfügbaren [TransportMedium-Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) zurückgeben.
@@ -135,7 +135,7 @@ Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage 
 Diese Methode erwartet keine besonderen Header.
 
 ### Body
-Diese Methode erfordert keinen Request-Body
+Diese Methode erfordert keinen Request-Body.
 
 ## API Response
 Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** eine Liste mit allen, für dieses TransportMedium verfügbaren [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) zurückgeben.
@@ -189,7 +189,7 @@ Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage 
 Diese Methode erwartet keine besonderen Header.
 
 ### Body
-Diese Methode erfordert keinen Request-Body
+Diese Methode erfordert keinen Request-Body.
 
 ## API Response
 Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** eine Liste mit allen verfügbaren [Treibstoffen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) zurückgeben.
@@ -239,7 +239,7 @@ Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage 
 Diese Methode erwartet keine besonderen Header.
 
 ### Body
-Diese Methode erfordert keinen Request-Body
+Diese Methode erfordert keinen Request-Body.
 
 ## API Response
 Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** eine Liste mit allen, für dieses TransportMedium verfügbaren [Treibstoffen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) zurückgeben.
