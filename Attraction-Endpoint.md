@@ -1,3 +1,6 @@
+# ❌ Dieser Endpunkt wird nicht länger unterstützt ❌
+
+
 # ATTRACTION REST API
 ## REST API Dummy with methods for create, read, update and delete of an attraction object
 
