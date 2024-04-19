@@ -8,6 +8,7 @@ Ziel ist es, eine [REST API](https://de.wikipedia.org/wiki/Representational_Stat
    1. [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt)
 1. [Autorisierung und Login](https://github.com/matteoklee/co2_hs-harz/wiki/Autorisierung-und-Login)
 1. [Endpunkte](https://github.com/matteoklee/co2_hs-harz/wiki/API-Endpunkte)
+   1. [Authorization](https://github.com/matteoklee/co2_hs-harz/wiki/Authorization-Endpoint)
    1. [User](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint)
    1. [Emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)
    1. [Transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)
