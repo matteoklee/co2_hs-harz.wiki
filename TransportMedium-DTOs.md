@@ -1,7 +1,7 @@
 # Was ist ein Transportmedium?
 Als **Transportmedium** wird das zur Reise genutzte Verkehrsmittel bezeichnet. <br> 
 Transportmedien werden bei Start der Applikation aus einem Datensatz ausgelesen und automatisch generiert. <br>
-Ein TransportMedium besitzt drei Kernkomponenten, welche sie voneinander abhebt:
+Ein TransportMedium besitzt drei Kernkomponenten, welche sie voneinander abheben:
 1. [Name](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#name) _(1, 2, PKW, Bus, etc...)_
 1. [Größe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#größe) _(Klein, Mittel, Groß)_
 1. [Treibstoff](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#treibstoff) _(Diesel, Benzin, etc...)_ <br>
