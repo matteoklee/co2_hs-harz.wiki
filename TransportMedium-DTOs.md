@@ -8,24 +8,24 @@ Ein TransportMedium besitzt drei Kernkomponenten, welche sie voneinander abhebt:
 
 ## Datenbank-Entität
 
-    private long ;
-    private String ;
-    private TransportMediumName ;
-    private TransportMediumSize ;
-    private TransportMediumFuel ;
-    private double ;
-    private double ;
-
 Ein TransportMedium in hat folgende Eigenschaften:
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
-| transportMediumId | Long | Identifikationsnummer der Gruppe | 1 |
-| transportMediumFileName | String | Einzigartiger Name der Gruppe | "Die Harzer" |
-| transportMediumName | [TransportMediumName](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#name) | Geheime Zeichenkette für Identitätsverifikation | "1234" |
-| transportMediumSize | [TransportMediumSize](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#größe) | Anzahl Reisende in der Gruppe | 4 |
-| transportMediumFuel | [TransportMediumFuel](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#treibstoff) | Erstellungszeitpunkt | 06.05.2024 13:37:00 |
-| transportMediumConsumption |
-| transportMediumVersion |
+| transportMediumId | Long | Identifikationsnummer | 1 |
+| transportMediumFileName | String | Dateiname der Quelldaten | "Pkw_Otto_gross_DE_2020_Basis.htm.htm" |
+| transportMediumName | [TransportMediumName](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#name) | Name / Typ des TransportMediums | CAR |
+| transportMediumSize | [TransportMediumSize](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#größe) | Größe des TransportMediums | LARGE |
+| transportMediumFuel | [TransportMediumFuel](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#treibstoff) | Treibstoff des TransportMediums | PETROl |
+| transportMediumConsumption | Double | Treibstoffverbrauch auf 100km | 5.2 |
+| transportMediumVersion | Double | Versionsnummer | 1.0 |## 
+
+## TransportMediumDTO
+Als Übergabeobjekt bei API-Abrufen (bspw. [TODO]():
+
+    private String transportMediumName;
+    private String transportMediumSize;
+    private String transportMediumFuel;
+    private Double transportMediumFuelConsumption;
 
 Als Response-Objekt kommen die Eigenschaften... <br>
 * ID
