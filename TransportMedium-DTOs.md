@@ -20,8 +20,9 @@ Ein TransportMedium in hat folgende Eigenschaften:
 | transportMediumVersion | Double | Versionsnummer | 1.0 |## 
 
 ## TransportMediumDTO
-Als Übergabeobjekt bei API-Abrufen (bspw. [GET /api/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint):
+Als Übergabeobjekt bei API-Anfragen (bspw. [POST /api/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint):
 
+#### Beispiel Objekt
 ```json
    "transportMediumDTO": {
       "transportMediumName": CAR,
@@ -31,34 +32,18 @@ Als Übergabeobjekt bei API-Abrufen (bspw. [GET /api/transport](https://github.c
    }
 ```
 
-Als Response-Objekt kommen die Eigenschaften... <br>
-* ID
-* Dateiname
-* Treibstoffverbrauch
+## TransportMediumResponseDTO
+Als Rückgabeobjekt bei API-Anfragen (bspw. [/api/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransport)
 
-dazu. Siehe hierfür die Beispiele der [Transport API](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body).
-
-Das Objekt `TransportMedium` ist für die Berechnung des CO2-Ausstoßes unerlässlich. Mithilfe dieses Objekts werden dem Backend alle erforderlichen Informationen geliefert, um aus dem Datensatz von Verkehrsmitteln das richtige auszuwählen.
-Als Response-Objekt liefert es dem Frontend Informationen zu den im Backend verwendeten Daten.
-
-#### Beispiel Request-Objekt
+#### Beispiel Objekt
 ``` json
 {
-    "transportMediumName": "Pkw",
-    "transportMediumSize": "gross",
-    "transportMediumFuel": "diesel"
-}
-```
-
-#### Beispiel Response-Objekt
-``` json
-{
-    "transportMediumConsumption":0.13505,
-    "transportMediumFileName":"Pkw_Diesel_mittel_DE_2020_Basis.htm.htm",
-    "transportMediumName":"Pkw",
-    "transportMediumFuel":"DIESEL",
-    "transportMediumSize":"MEDIUM",
-    "transportMediumId":153
+   "transportMediumConsumption":0.069517,
+   "transportMediumFileName":"Pkw_PHEV_Otto_gross_DE_2020_50.htm.htm",
+   "transportMediumName":"Pkw",
+   "transportMediumFuel":"PHEV_OTTO",
+   "transportMediumSize":"LARGE",
+   "transportMediumId":152
 }
 ```
 
