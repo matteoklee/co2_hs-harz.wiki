@@ -2,7 +2,7 @@ Diese Software ist Teil des CO2-Rechners der Hochschule Harz. <br>
 Ziel ist es, eine [REST API](https://de.wikipedia.org/wiki/Representational_State_Transfer) zur Berechnung des CO2-Ausstoßes auf Reisen von und nach Wernigerode, sowie zwischen anderen Orten bereitzustellen.
 
 # Inhalt
-1. [Objekte](https://github.com/matteoklee/co2_hs-harz/wiki/Objekte)
+1. [Transferobjekte (DTOs)](https://github.com/matteoklee/co2_hs-harz/wiki/Objekte)
    1. [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) 
    1. [Group](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppen-Objekt)
    1. [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt)
