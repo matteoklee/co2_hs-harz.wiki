@@ -20,12 +20,16 @@ Ein TransportMedium in hat folgende Eigenschaften:
 | transportMediumVersion | Double | Versionsnummer | 1.0 |## 
 
 ## TransportMediumDTO
-Als Übergabeobjekt bei API-Abrufen (bspw. [TODO]():
+Als Übergabeobjekt bei API-Abrufen (bspw. [GET /api/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint):
 
-    private String transportMediumName;
-    private String transportMediumSize;
-    private String transportMediumFuel;
-    private Double transportMediumFuelConsumption;
+```json
+   "transportMediumDTO": {
+      "transportMediumName": CAR,
+      "transportMediumSize": "LARGE",
+      "transportMediumFuel": "PETROL",
+      "transportMediumFuelConsumption": 5.2
+   }
+```
 
 Als Response-Objekt kommen die Eigenschaften... <br>
 * ID
