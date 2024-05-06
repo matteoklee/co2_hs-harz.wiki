@@ -1,9 +1,31 @@
 # Was ist ein Transportmedium?
 Als **Transportmedium** bezeichnen wir das Verkehrsmittel, mit welchem gereist wird. <br> 
-Als Request-Objekt besteht es aus folgenden drei Eigenschaften ([Genauere Angaben](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#erlaubte-angaben)):
-1. [Name](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#name) _(1, 2, PKW, Bus, etc...)_
-1. [Größe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) _(Klein, Mittel, Groß)_
-1. [Treibstoff](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) _(Diesel, Benzin, etc...)_ <br>
+Transportmedien werden bei Start der Applikation aus einem Datensatz ausgelesen und automatisch generiert. <br>
+Ein TransportMedium besitzt drei Kernkomponenten, welche sie voneinander abhebt:
+1. [Name](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#name) _(1, 2, PKW, Bus, etc...)_
+1. [Größe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#größe) _(Klein, Mittel, Groß)_
+1. [Treibstoff](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#treibstoff) _(Diesel, Benzin, etc...)_ <br>
+
+## Datenbank-Entität
+
+    private long ;
+    private String ;
+    private TransportMediumName ;
+    private TransportMediumSize ;
+    private TransportMediumFuel ;
+    private double ;
+    private double ;
+
+Ein TransportMedium in hat folgende Eigenschaften:
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| transportMediumId | Long | Identifikationsnummer der Gruppe | 1 |
+| transportMediumFileName | String | Einzigartiger Name der Gruppe | "Die Harzer" |
+| transportMediumName | [TransportMediumName](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#name) | Geheime Zeichenkette für Identitätsverifikation | "1234" |
+| transportMediumSize | [TransportMediumSize](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#größe) | Anzahl Reisende in der Gruppe | 4 |
+| transportMediumFuel | [TransportMediumFuel](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#treibstoff) | Erstellungszeitpunkt | 06.05.2024 13:37:00 |
+| transportMediumConsumption |
+| transportMediumVersion |
 
 Als Response-Objekt kommen die Eigenschaften... <br>
 * ID
