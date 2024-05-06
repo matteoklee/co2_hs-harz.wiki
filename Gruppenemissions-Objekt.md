@@ -1,8 +1,40 @@
 # Was ist eine Gruppenemission?
-Wir bieten die Option Emissionen einer [Gruppe](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppen-Objekt) zu speichern. Eine Gruppenemission stellt dabei die Emission dieser Reisegruppe auf einer gewählten Route dar und wird zur Berechnung der Emissionswertung genutzt. <br>
+Wir bieten die Option Emissionen einer [Gruppe](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs) zu speichern. Eine Gruppenemission stellt dabei die Emission dieser Reisegruppe auf einer gewählten Route dar und wird zur Berechnung der Emissionswertung genutzt. <br>
 Die Emissionswertung kann in Zukunft für ein Prämienprogramm genutzt werden. Aktuell besteht noch keine Möglichkeit zur Validierung dieser Emissionen und beruht auf Vertrauen in den Nutzer. <br> <br>
 
-> ⚠️ Diese Dokumentation ist veraltet.
+## Datenbank-Entität
+
+private long ;
+    private String ;
+    private String ;
+    private boolean ;
+
+    //private long groupEmissionTransportMediumId;
+
+    @ManyToOne
+    @JoinColumn(name = "transportMediumId")
+    private TransportMediumEntity ;
+
+    @ManyToOne
+    @JoinColumn(name = "groupId")
+    private GroupEntity ;
+    private double groupEmission;
+    private double groupEmissionScore;
+    private Date groupEmissionCreateDate;
+
+Ein GroupEmissionEntity hat folgende Eigenschaften:
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| groupEmissionId | Long | Identifikationsnummer | 1 |
+| groupEmissionStartLocation | String | Startpunkt der Route | "Magdeburg" |
+| groupEmissionEndLocation | String | Endpunkt der Route | "Wernigerode" |
+| groupEmissionDistance | Double | Länge der Route in km | 120.3 |
+| groupEmissionCustomTransportMedium | Boolean | Ob ein personalisiertes Transportmedium verwendet wurde | false |
+| groupEmissionTransportMedium | [TransportMediumEntity](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#datenbank-entit%C3%A4t) | Genutztes Transportmedium | -- |
+| group| [GroupEntity](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs#datenbank-entit%C3%A4t) | Gruppe | -- |
+| groupEmission | Double | CO2 Emission | 36.7 |
+| groupEmissionScore | Double | Bewertung | -10 |
+| groupEmissionCreateDate | Date | Erstellungszeitpunkt | 06.05.2024 13:37:00 |
 
 ## Als Request-Objekt (groupEmissionDTO)
 
