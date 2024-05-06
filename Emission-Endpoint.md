@@ -1,5 +1,5 @@
 Dieser API Endpunkt stellt Funktionen zur Berechnung der CO2-Emission zur Verfügung.
-Nachfolgender Artikel erfordert Kenntnis über das [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium)-Objekt.
+Nachfolgender Artikel erfordert Kenntnis über das [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs)-Objekt.
 
 🌐 http://217.160.66.229:8080/api/emission
 
@@ -25,7 +25,7 @@ Folgende Wertepaare werden im Request Body benötigt:
 |:----------------:|:------:|--------------|----------------------------------------|-----------------------|
 |startLocation     | String | -            | Name des Startorts                     | "Magdeburg"           |
 |endLocation       | String | -            | Name des Zielorts                      | "Wernigerode"         |
-|transportMediumDTO| JSON   | -            | Das zu verwendende [Transportmedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#beispiel-request-objekt) |
+|transportMediumDTO| JSON   | -            | Das zu verwendende [Transportmedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs) | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#beispiel-request-objekt) |
 
 <br>
 
