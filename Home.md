@@ -4,7 +4,7 @@ Ziel ist es, eine [REST API](https://de.wikipedia.org/wiki/Representational_Stat
 # Inhalt
 1. [Transferobjekte (DTOs)](https://github.com/matteoklee/co2_hs-harz/wiki/Objekte)
    1. [EmissionCalculation](https://github.com/matteoklee/co2_hs-harz/wiki/EmissionCalculation-DTOs)
-   1. [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) 
+   1. [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs) 
    1. [Group](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppen-Objekt)
    1. [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt)
 1. [Autorisierung und Login](https://github.com/matteoklee/co2_hs-harz/wiki/Autorisierung-und-Login)
