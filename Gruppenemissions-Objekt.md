@@ -57,13 +57,19 @@ Ein GroupEmissionRequestDTO hat folgende Eigenschaften;
    "endLocation": "Wernigerode",
    "distance": 80.0,
    "transportMediumDTO":
-      {
-          ...
-      },
+   {
+      "transportMediumName": "CAR",
+      "transportMediumSize": "LARGE",
+      "transportMediumFuel": "PETROL",
+      "transportMediumFuelConsumption": 5.2
+   },
    "groupEmissionDTO":
-      {
-          ...
-      }
+   {
+      "groupEmission": 37.789958586960005,
+      "groupEmissionNickName": "Test",
+      "groupEmissionPassPhrase": "1234",
+      "groupEmissionSize": 3
+   }
 }
 ```
 
