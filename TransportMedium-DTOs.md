@@ -25,7 +25,7 @@ Als Übergabeobjekt bei API-Anfragen (bspw. [POST /api/transport](https://github
 #### Beispiel Objekt
 ```json
    "transportMediumDTO": {
-      "transportMediumName": CAR,
+      "transportMediumName": "CAR",
       "transportMediumSize": "LARGE",
       "transportMediumFuel": "PETROL",
       "transportMediumFuelConsumption": 5.2
