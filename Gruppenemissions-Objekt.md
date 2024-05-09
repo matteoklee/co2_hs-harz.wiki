@@ -104,7 +104,7 @@ Eine Gruppenemission hat folgende Eigenschaften:
 | groupEmissionEndLocation | String | Zielort der Route | "Magdeburg" |
 | groupEmissionCustomTransportMedium | Boolean | Ob ein personalisiertes Transportmedium genutzt wurde | false |
 | groupEmissionTransportMediumId | String | Zielort der Route | 211 |
-| group | [Gruppe](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppen-Objekt) | Gruppe für welche die Emission gespeichert wird | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppen-Objekt#beispiel-objekt) |
+| group | [GroupResponseDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs#groupresponsedto) | Gruppe für welche die Emission gespeichert wird | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs#beispiel-objekt) |
 | groupEmission | Double | Ausgestoßene Menge CO2 in Kilogramm | 37 |
 | groupEmissionScore | Double | Emissionswertung | 0.0 |
 | groupEmissionTransportMediumId | String | Zeitstempel der Speicherung | "2023-12-07T18:02:11.483+00:00" |
