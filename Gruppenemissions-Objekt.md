@@ -38,8 +38,37 @@ Ein GroupEmissionEntity hat folgende Eigenschaften:
 | groupEmissionScore | Double | Bewertung | -10 |
 | groupEmissionCreateDate | Date | Erstellungszeitpunkt | 06.05.2024 13:37:00 |
 
-## Als Request-Objekt (groupEmissionDTO)
+## Als Request-Objekt (GroupEmissionRequestDTO)
+Dieses DTO wird beim Speichern von Gruppenemissionen eingesetzt. (POST /api/groupEmission)
+Ein GroupEmissionRequestDTO hat folgende Eigenschaften;
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| startLocation| String | Ursprung der Route | "Magdeburg" |
+| endLocation| String | Destination der Route | "Wernigerode" |
+| distance| Double | Länge der Route in Kilometern | 80.0 |
+| transportMediumDTO | [TransportMediumDTO](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#transportmediumdto) | Verwendetes Transportmedium | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#beispiel-objekt) |
+| groupEmissionDTO | [GroupEmissionDTO](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#transportmediumdto) | Verwendetes Transportmedium | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#beispiel-objekt) |
 
+#### Beispiel Objekt
+
+```json
+{
+   "startLocation": "Magdeburg",
+   "endLocation": "Wernigerode",
+   "distance": 80.0,
+   "transportMediumDTO":
+      {
+          ...
+      },
+   "groupEmissionDTO":
+      {
+          ...
+      }
+}
+```
+
+## Als untergeordnetes Request-Objekt (GroupEmissionDTO)
+Dieses DTO wird beim Speichern von Gruppenemissionen eingesetzt. (POST /api/groupEmission) und wird von GroupEmissionRequestDTO eingesetzt.
 Ein GroupEmissionDTO hat folgende Eigenschaften:
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
@@ -58,7 +87,7 @@ Ein GroupEmissionDTO hat folgende Eigenschaften:
 }
 ```
 
-## Als Response-Objekt
+## Als Response-Objekt (GroupEmissionResponseDTO)
 
 Eine Gruppenemission hat folgende Eigenschaften:
 
