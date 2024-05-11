@@ -4,7 +4,7 @@
    1. [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs) 
    1. [Group](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs)
    1. [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs)
-   1. [Statistics]()
+   1. [Statistics](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs)
    1. [Tracking]()
    1. [Auth & Users]()
 1. [Autorisierung und Login](https://github.com/matteoklee/co2_hs-harz/wiki/Autorisierung-und-Login)
