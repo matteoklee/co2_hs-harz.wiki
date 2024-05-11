@@ -16,7 +16,7 @@ Ein GroupEntity hat folgende Eigenschaften:
 | groupCreateDate | Date | Erstellungszeitpunkt | 06.05.2024 13:37:00 |
 
 ## GroupResponseDTO
-Als Rückgabeobjekt bei API-Abrufen (bspw. [GET api/emission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Endpoint)):
+Als Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/group](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Endpoint)):
 
 > Passphrase wird nicht übermittelt
 
