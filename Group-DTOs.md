@@ -19,6 +19,12 @@ Ein GroupEntity hat folgende Eigenschaften:
 Als Rückgabeobjekt bei API-Abrufen (bspw. [GET api/emission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Endpoint)):
 
 > Passphrase wird nicht übermittelt
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| groupId| Long | Identifikationsnummer der Gruppe | 1 |
+| groupNickName | String | Einzigartiger Name der Gruppe | "Die Harzer" |
+| groupSize | Integer | Anzahl Reisende in der Gruppe | 4 |
+| groupCreateDate | Date | Erstellungszeitpunkt | 06.05.2024 13:37:00 |
 
 #### Beispiel Objekt
 ```json
