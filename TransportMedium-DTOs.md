@@ -20,7 +20,7 @@ Ein TransportMedium in hat folgende Eigenschaften:
 | transportMediumVersion | Double | Versionsnummer | 1.0 |## 
 
 ## TransportMediumDTO
-Als Übergabeobjekt bei API-Anfragen (bspw. [POST /api/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint):
+Als Übergabeobjekt bei API-Anfragen (bspw. [POST /api/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)):
 
 #### Beispiel Objekt
 ```json
@@ -33,7 +33,7 @@ Als Übergabeobjekt bei API-Anfragen (bspw. [POST /api/transport](https://github
 ```
 
 ## TransportMediumResponseDTO
-Als Rückgabeobjekt bei API-Anfragen (bspw. [/api/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransport)
+Als Rückgabeobjekt bei API-Anfragen (bspw. [/api/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransport)):
 
 #### Beispiel Objekt
 ``` json
