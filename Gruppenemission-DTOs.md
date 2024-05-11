@@ -27,7 +27,7 @@ Ein GroupEmissionRequestDTO hat folgende Eigenschaften;
 | endLocation| String | Destination der Route | "Wernigerode" |
 | distance| Double | Länge der Route in Kilometern | 80.0 |
 | transportMediumDTO | [TransportMediumDTO](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#transportmediumdto) | Verwendetes Transportmedium | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#beispiel-objekt) |
-| groupEmissionDTO | [GroupEmissionDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#als-untergeordnetes-request-objekt-groupemissiondto) | Reisegruppe und CO2 Emission | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#beispiel-objekt-1) |
+| groupEmissionDTO | [GroupEmissionDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs#als-untergeordnetes-request-objekt-groupemissiondto) | Reisegruppe und CO2 Emission | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs#beispiel-objekt-1) |
 
 #### Beispiel Objekt
 
