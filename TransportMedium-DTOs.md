@@ -37,7 +37,7 @@ Als Rückgabeobjekt bei API-Anfragen (bspw. [/api/transport](https://github.com/
 
 #### Beispiel Objekt
 ``` json
-transportMediumResponseDTO: {
+"transportMediumResponseDTO": {
    "transportMediumConsumption":0.069517,
    "transportMediumFileName":"Pkw_PHEV_Otto_gross_DE_2020_50.htm.htm",
    "transportMediumName":"Pkw",
