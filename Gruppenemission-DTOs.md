@@ -56,6 +56,7 @@ Ein GroupEmissionRequestDTO hat folgende Eigenschaften;
 ## Als untergeordnetes Request-Objekt (GroupEmissionDTO)
 Dieses DTO wird beim Speichern von Gruppenemissionen eingesetzt. (POST /api/groupEmission) und wird von GroupEmissionRequestDTO verwendet.
 Ein GroupEmissionDTO hat folgende Eigenschaften:
+
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
 | groupEmission | Double | Ausgestoßene Menge CO2 in Kilogramm | 37.78 |
