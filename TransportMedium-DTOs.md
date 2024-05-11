@@ -24,12 +24,12 @@ Als Übergabeobjekt bei API-Anfragen (bspw. [POST /api/transport](https://github
 
 #### Beispiel Objekt
 ```json
-   "transportMediumDTO": {
-      "transportMediumName": "CAR",
-      "transportMediumSize": "LARGE",
-      "transportMediumFuel": "PETROL",
-      "transportMediumFuelConsumption": 5.2
-   }
+"transportMediumDTO": {
+   "transportMediumName": "CAR",
+   "transportMediumSize": "LARGE",
+   "transportMediumFuel": "PETROL",
+   "transportMediumFuelConsumption": 5.2
+}
 ```
 
 ## TransportMediumResponseDTO
@@ -37,7 +37,7 @@ Als Rückgabeobjekt bei API-Anfragen (bspw. [/api/transport](https://github.com/
 
 #### Beispiel Objekt
 ``` json
-{
+transportMediumResponseDTO: {
    "transportMediumConsumption":0.069517,
    "transportMediumFileName":"Pkw_PHEV_Otto_gross_DE_2020_50.htm.htm",
    "transportMediumName":"Pkw",
