@@ -24,7 +24,10 @@ Als Übergabeobjekt bei API-Anfragen (bspw. [POST /api/transport](https://github
 
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
-| transportMediumName | String (any of  | Name bzw. Typ des Transportmediums
+| transportMediumName | String (aus [Liste](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#key--transportmediumname)) | Name bzw. Typ des Transportmediums | "CAR" |
+| transportMediumSize | String (aus [Liste](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#key--transportmediumsize)) | Größe des Transportmediums | "LARGE" |
+| transportMediumFuel | String (aus [Liste](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#key--transportmediumfuel)) | Treibstoff des Transportmediums | "PETROL" |
+| transportMediumFuelConsumption | Double | Personalisierter Treibstoffverbrauch | 5.2 |
 
 #### Beispiel Objekt
 ```json
@@ -38,6 +41,15 @@ Als Übergabeobjekt bei API-Anfragen (bspw. [POST /api/transport](https://github
 
 ## TransportMediumResponseDTO
 Als Rückgabeobjekt bei API-Anfragen (bspw. [/api/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransport)):
+
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| transportMediumConsumption | Double | Treibstoffverbrauch pro Kilometer | 0.069517 |
+| transportMediumFileName | String | Name der Quell-Datei | "Pkw_PHEV_Otto_gross_DE_2020_50.htm.htm" |
+| transportMediumName | String (aus [Liste](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#key--transportmediumname)) | Name bzw. Typ des Transportmediums | "CAR" |
+| transportMediumSize | String (aus [Liste](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#key--transportmediumsize)) | Größe des Transportmediums | "LARGE" |
+| transportMediumFuel | String (aus [Liste](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#key--transportmediumfuel)) | Treibstoff des Transportmediums | "PETROL" |
+| transportMediumId | Long | Identifikationsnummer des Transportmediums | 152 |
 
 #### Beispiel Objekt
 ``` json
