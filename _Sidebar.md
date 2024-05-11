@@ -3,7 +3,7 @@
    1. [EmissionCalculation](https://github.com/matteoklee/co2_hs-harz/wiki/EmissionCalculation-DTOs)
    1. [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs) 
    1. [Group](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs)
-   1. [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt)
+   1. [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs)
    1. [Statistics]()
    1. [Tracking]()
    1. [Auth & Users]()
