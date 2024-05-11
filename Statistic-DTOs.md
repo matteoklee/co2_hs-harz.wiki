@@ -11,8 +11,8 @@ Als Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions
 
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
-| total | [TotalAggregationDTO]() | DTO welches kumulierte Werte enthält | [JSON]() |
-| average| [AverageAggregationDTO]()| DTO welches durchschnittliche Werte enthält | [JSON]() |
+| total | [TotalAggregationDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#totalaggregationdto) | DTO welches kumulierte Werte enthält | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#beispiel-objekt-1) |
+| average| [AverageAggregationDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#averageaggregationdto)| DTO welches durchschnittliche Werte enthält | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#beispiel-objekt-2) |
 
 #### Beispiel Objekt
 ```json
