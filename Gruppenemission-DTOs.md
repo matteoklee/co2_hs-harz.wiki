@@ -18,9 +18,9 @@ Ein GroupEmissionEntity hat folgende Eigenschaften:
 | groupEmissionScore | Double | Bewertung | -10 |
 | groupEmissionCreateDate | Date | Erstellungszeitpunkt | 06.05.2024 13:37:00 |
 
-## Als Request-Objekt (GroupEmissionRequestDTO)
-Dieses DTO wird beim Speichern von Gruppenemissionen eingesetzt. (POST /api/groupEmission)
-Ein GroupEmissionRequestDTO hat folgende Eigenschaften;
+## GroupEmissionRequestDTO
+Als Anfrageobjekt bei API-Abrufen (bspw. POST [/api/groupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#post-apigroupemission)):
+
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
 | startLocation| String | Ursprung der Route | "Magdeburg" |
@@ -53,9 +53,8 @@ Ein GroupEmissionRequestDTO hat folgende Eigenschaften;
 }
 ```
 
-## Als untergeordnetes Request-Objekt (GroupEmissionDTO)
-Dieses DTO wird beim Speichern von Gruppenemissionen eingesetzt. (POST /api/groupEmission) und wird von GroupEmissionRequestDTO verwendet.
-Ein GroupEmissionDTO hat folgende Eigenschaften:
+## GroupEmissionDTO
+Als untergeordnetes Anfrageobjekt bei API-Abrufen (bspw. [/api/groupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#post-apigroupemission)) und wird von GroupEmissionRequestDTO verwendet:
 
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
@@ -75,9 +74,9 @@ Ein GroupEmissionDTO hat folgende Eigenschaften:
 }
 ```
 
-## Als Response-Objekt (GroupEmissionResponseDTO)
+## GroupEmissionResponseDTO
 
-Eine Gruppenemission hat folgende Eigenschaften:
+Als Rückgabeobjekt bei API-Abrufen (bspw. GET [/api/privategroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#get-apiprivategroupemission)):
 
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
