@@ -22,6 +22,10 @@ Ein TransportMedium in hat folgende Eigenschaften:
 ## TransportMediumDTO
 Als Übergabeobjekt bei API-Anfragen (bspw. [POST /api/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)):
 
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| transportMediumName | String (any of  | Name bzw. Typ des Transportmediums
+
 #### Beispiel Objekt
 ```json
 "transportMediumDTO": {
