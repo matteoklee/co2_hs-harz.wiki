@@ -1,1 +1,79 @@
-Coming soon
+# Was sind Statistiken?
+Um die Nutzung und die Ergebnisse des CO2-Rechners auswerten zu können, speichern wir relevante Daten ab, welche über den [Statistik-Endpunkt](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint) abgefragt werden können.
+<br> <br>
+
+## Datenbank-Entität
+
+Für die Statistiken werden keine eigenen Datenbankentitäten verwendet. Stattdessen werden [Group](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs)- und [GroupEmission-Entities](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs) verwendet.
+
+## AggregationStatisticDTO
+Als Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions/aggregation](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)):
+
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| total | [TotalAggregationDTO]() | DTO welches kumulierte Werte enthält | [JSON]() |
+| average| [AverageAggregationDTO]()| DTO welches durchschnittliche Werte enthält | [JSON]() |
+
+#### Beispiel Objekt
+```json
+"aggregationStatisticsDTO": {
+   "total": {
+      "calculations": 10,
+      "emission": 500.0,
+      "distance": 751400.0,
+      "score": 384.5,
+      "groups": 3,
+      "groupSize": 9
+   },
+   "average":{
+      "emission": 50.0,
+      "distance": 75140.0,
+      "score": 38.45,
+      "groupSize": 3
+   }
+}
+```
+
+## TotalAggregationDTO
+Als untergeordnetes Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions/aggregation](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)):
+
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| calculations | Long | Anzahl an durchgeführten Berechnungen | 10 |
+| emission | Double | Kumulierte CO2-Emission (alle Berechnungen) | 500.0 |
+| distance | Double | Kumulierte Routenlänge (alle Berechnungen) | 751400.0 |
+| score| Double | Kumulierte Bewertung (alle Berechnungen) | 384.5 |
+| groups | Long | Anzahl gespeicherter Gruppen | 3 |
+| groupSize | Long | Kumulierte Gruppengröße (alle Gruppen) | 9 |
+
+#### Beispiel Objekt
+```json
+"totalAggregationDTO": {
+   "calculations": 10,
+   "emission": 500.0,
+   "distance": 751400.0,
+   "score": 384.5,
+   "groups": 3,
+   "groupSize": 9
+}
+```
+
+## AverageAggregationDTO
+Als untergeordnetes Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions/aggregation](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)):
+
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| emission | Double | Durchschnittliche CO2-Emission (über alle Berechnungen) | 50.0 |
+| distance | Double | Durchschnittliche Routenlänge (über alle Berechnungen) | 75140.0 |
+| score | Double | Durchschnittliche Bewertung (über alle Berechnungen) | 38.45 |
+| groupSize | Double | Durchschnittliche Gruppengröße (über alle Gruppen) | 3 |
+
+#### Beispiel Objekt
+```json
+"averageAggregationDTO":{
+   "emission": 50.0,
+   "distance": 75140.0,
+   "score": 38.45,
+   "groupSize": 3
+}
+```
