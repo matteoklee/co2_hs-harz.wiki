@@ -92,7 +92,7 @@ Als Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
 | averageDistance | Double | Durchschnittliche Routenlänge (über alle Berechnungen) | 75140.0 |
-| origins | Array of [LocationUsageDTO]()| Array von LocationUsageDTOs, welche die Nutzung von  | [JSON]() |
+| origins | Array of [LocationUsageDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#locationusagedto)| Array von LocationUsageDTOs, welche die Nutzung von  | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#beispiel-objekt-4) |
 
 #### Beispiel Objekt
 ```json
