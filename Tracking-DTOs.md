@@ -48,7 +48,7 @@ Als Anfrageobjekt bei API-Aufrufen (bspw. [POST api/tracking](https://github.com
 
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
-| visitorStats | Array of [GenericStatDTOs]()| Array von GenericStatDTOs eines unbestimmten Typs | [JSON]() |
+| visitorStats | Array of [GenericStatDTOs](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-DTOs#genericstatdto)| Array von GenericStatDTOs eines unbestimmten Typs | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-DTOs#beispiel-objekt-2) |
 
 #### Beispiel Objekt
 ```json
@@ -77,7 +77,7 @@ Als Rückgabeobjekt bei API-Aufrufen (bspw. [GET api/statistics/visits](https://
 |--------|-------|---------------|-----------|
 | id | Long | Identifikationsnummer des VisitorStats | 1 |
 | timestamp | Date | Zeitstempel des Speicherzeitpunkts | "2024-04-19T12:56:32.024+00:00" |
-| visitorStats | Array of [GenericStatDTOs]()| Array von GenericStatDTOs eines unbestimmten Typs | [JSON]() |
+| visitorStats | Array of [GenericStatDTOs](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-DTOs#genericstatdto)| Array von GenericStatDTOs eines unbestimmten Typs | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-DTOs#beispiel-objekt-2) |
 
 #### Beispiel Objekt
 ```json
