@@ -7,6 +7,8 @@ Um die Nutzung und die Ergebnisse des CO2-Rechners auswerten zu können, speiche
 Für die Statistiken werden keine eigenen Datenbankentitäten verwendet. Stattdessen werden [Group](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs)- und [GroupEmission-Entities](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs) verwendet.
 
 ## AggregationStatisticDTO
+Übermittelt Statistiken im Bezug auf Emissionen, Routen und Gruppen.
+<br>
 Als Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions/aggregation](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)):
 
 | KEY    | Type  | Beschreibung  | Beispiel  |
@@ -35,6 +37,8 @@ Als Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions
 ```
 
 ## TotalAggregationDTO
+Übermittelt Totale-Statistiken im Bezug auf Emissionen, Routen und Gruppen.
+<br>
 Als untergeordnetes Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions/aggregation](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)):
 
 | KEY    | Type  | Beschreibung  | Beispiel  |
@@ -59,6 +63,8 @@ Als untergeordnetes Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/stat
 ```
 
 ## AverageAggregationDTO
+Übermittelt Durchschnitts-Statistiken im Bezug auf Emissionen, Routen und Gruppen.
+<br>
 Als untergeordnetes Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions/aggregation](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)):
 
 | KEY    | Type  | Beschreibung  | Beispiel  |
@@ -75,5 +81,83 @@ Als untergeordnetes Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/stat
    "distance": 75140.0,
    "score": 38.45,
    "groupSize": 3
+}
+```
+
+## DistanceStatisticDTO
+Übermittelt Statistiken im Bezug zu berechneten Routen, Start- und Zielorten.
+<br>
+Als Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions/aggregation](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)):
+
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| averageDistance | Double | Durchschnittliche Routenlänge (über alle Berechnungen) | 75140.0 |
+| origins | Array of [LocationUsageDTO]()| Array von LocationUsageDTOs, welche die Nutzung von  | [JSON]() |
+
+#### Beispiel Objekt
+```json
+"distanceStatisticsDTO": {
+   "averageDistance": 75140.0,
+   "origins": [
+      {
+         "location": "Magdeburg",
+         "amount": 53
+      },
+      {
+         "location": "Berlin",
+         "amount": 29
+      }
+   ],
+   "destinations": [
+      {
+         "location": "Wernigerode",
+         "amount": 69
+      },
+      {
+         "location": "Goslar",
+         "amount": 13
+      }
+   ]
+}
+```
+
+## LocationUsageDTO
+Übermittelt Statistiken im Bezug zu Ortschaften und deren Nutzung als Start- oder Zielort.
+<br>
+Als untergeordnetes Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions/aggregation](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)):
+
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| location | String | wörtlich angegebener Ort | "Wernigerode" |
+| amount | Long | Anzahl an Nutzungen dieser exakten location | 69 |
+
+#### Beispiel Objekt
+```json
+"locationUsageDTO": {
+   "location": "Wernigerode",
+   "amount": 69
+}
+```
+
+## TransportMediumUsageDTO
+Übermittelt Statistiken im Bezug zu Transportmedien und deren Nutzung.
+<br>
+Als Rückgabeobjekt bei API-Abrufen (bspw. [GET api/private/statistics/emissions/aggregation](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)):
+
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| transportMedium | [TransportMediumDTO](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#transportmediumdto) | Das TransportMedium dessen Nutzung beschrieben wird | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#beispiel-objekt) |
+| amount | Long | Anzahl an Nutzungen dieses exakten TransportMediums | 42 |
+
+#### Beispiel Objekt
+```json
+"locationUsageDTO": 
+   "transportMedium": {
+      "transportMediumName": "CAR",
+      "transportMediumSize": "LARGE",
+      "transportMediumFuel": "PETROL",
+      "transportMediumFuelConsumption": 5.2
+   },
+   "amount": 42
 }
 ```
