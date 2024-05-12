@@ -37,38 +37,6 @@ Als Rückgabeobjekt bei API-Abfragen (bspw. [GET api/private/users](https://gith
 }
 ```
 
-## Datenbank-Entität
-
-Ein UserEntity hat folgende Eigenschaften:
-| KEY    | Type  | Beschreibung  | Beispiel  |
-|--------|-------|---------------|-----------|
-| userId | Long | Identifikationsnummer des Nutzers | 1 |
-| userName| String | Name des Benutzers | "Max Mustermann" |
-| userPassword | String | (Verschlüsseltes) Passwort des Nutzers | "passwort" |
-| userRole | UserRole| Rolle des Nutzers (_ADMIN, DEV, AUTHOR or USER_) | AUTHOR |
-
-## UserDTO
-Als Rückgabeobjekt bei API-Abfragen (bspw. [GET api/private/users](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint#get-apiprivateusers)):
-
-> Passwort wird (obwohl verschlüsselt) zur Sicherheit leer angezeigt
-
-| KEY    | Type  | Beschreibung  | Beispiel  |
-|--------|-------|---------------|-----------|
-| userId | Long | Identifikationsnummer des Nutzers | 1 |
-| userName| String | Name des Benutzers | "Max Mustermann" |
-| userPassword | String | Zensiertes Passwort des Nutzers | "" (blank)|
-| userRole | UserRole | Rolle des Nutzers (_ADMIN, DEV, AUTHOR or USER_) | AUTHOR |
-
-#### Beispiel Objekt
-```json
-"userDTO": {
-   "userId": 1,
-   "userNickName": "Max Mustermann",
-   "userPassword": "",
-   "userRole": "AUTHOR"
-}
-```
-
 ## JwtRequestDTO
 Als Anfrageobjekt bei der Authorisierungsanfrage ([POST auth/login](https://github.com/matteoklee/co2_hs-harz/wiki/Authorization-Endpoint#post-authlogin)):
 
