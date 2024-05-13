@@ -3,8 +3,6 @@ Für nähere Informationen zum Objekt `TransportMedium` siehe [TransportMedium](
 
 > 🌐 http://217.160.66.229:8080/api/transport
 
-> ⚠️ Dieser Endpunkt ist zum aktuellen Zeitpunkt unvollständig und unterliegt Änderungen.
-
 # Methoden
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
