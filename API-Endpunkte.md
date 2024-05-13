@@ -13,6 +13,10 @@ Alle nachfolgenden Endpunkte sind aktuell unter dieser URL erreichbar: <br>
 | /api/[transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)  | Abfrage von Transportmitteln, Treibstoff, etc.
 
 ## API Tree
+[/auth]() <br>
+`└──`[/login]() <br>
+`     └──`[[POST]]()<br>
+
 [/api](https://github.com/matteoklee/co2_hs-harz/wiki/API-Endpunkte) <br>
 `├──`[/private]() <br>
 `│    ├──`[/group]() <br>
