@@ -3,6 +3,8 @@ Nachfolgender Artikel erfordert Kenntnis über das [TransportMedium](https://git
 
 🌐 http://217.160.66.229:8080/api/emission
 
+> ⚠️ Diese Dokumentation ist veraltet und wird aktuell überarbeitet. Informationen zum aktuellen Stand des Endpunkts sind in diesem [Pull-Request](https://github.com/INF23Team/backend_co2-hs-harz/pull/4) beschrieben.
+
 # Methoden
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
