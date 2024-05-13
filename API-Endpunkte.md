@@ -7,34 +7,50 @@ Alle nachfolgenden Endpunkte sind aktuell unter dieser URL erreichbar: <br>
 |:---------------:|--------------|
 | /api/[emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)   | Berechnung der CO2 Emission
 | /api/[transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)  | Abfrage von Transportmitteln, Treibstoff, etc.
-| /api/[attractions](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpunkt)| Abfrage und Verwaltung von Attraktionen
-| /api/[group]()| Abfrage und Verwaltung von Gruppen
+| /api/[group](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Endpoint)| Abfrage und Verwaltung von Gruppen
 | /api/[groupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint)| Speichern und Abfragen von Gruppenemissionen
-| /api/[statistics](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint) | Speichern von Frontend-Statistiken |
+| /api/[statistics](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint) | Abrufen von Statistiken |
+| /api/[tracking](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint) | Speichern von Nutzerverhalten |
 
 ## API Tree
 [/api](https://github.com/matteoklee/co2_hs-harz/wiki/API-Endpunkte) <br>
+`├──`[/private]() <br>
+`│    ├──`[/group]() <br>
+`│    │    └──`[[GET]]() <br>
+`│    ├──`[/groupEmission]() <br>
+`│    │    └──`[[GET]]() <br>
+`│    ├──`[/register]() <br>
+`│    │    └──`[[POST]]() <br>
+`│    └──`[/users]() <br>
+`│         └──`[[GET]]() <br>
 `├──`[/emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint) <br>
-`│    └──`[[POST]](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint#post-apiemission) <br>
-`├──`[/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint) <br>
-`│    ├──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransport) <br>
-`│    ├──`[/size](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportsize) <br>
-`│    │    ├──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportsize) <br>
-`│    │    └──`[/{id}](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportsizeid) <br>
-`│    │         └──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportsizeid) <br>
-`│    └──`[/fuel](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuel) <br>
-`│         ├──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuel) <br>
-`│         └──`[/{id}](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuelid) <br>
-`│              └──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuelid) <br>
-`├──`[/group]() <br>
+`│    ├──`[[POST]](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint#post-apiemission) <br>
+`│    └──`[/kids]() <br>
+`│         └──`[[POST]]() <br>
 `├──`[/groupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint) <br>
-`│    ├──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#get-apigroupemission) <br>
 `│    └──`[[POST]](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#post-apigroupemission) <br>
 `├──`[/statistics](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint) <br>
-`│    └──`[[POST]](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint) <br>
-`└──`[/attraction](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint) <br>
-`     ├──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#find-all-existing-attractions---get-apiattractions) <br>
-`     ├──`[/{id}](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#find-an-attraction-by-id---get-apiattractionsid)<br>
-`     │    └──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#find-an-attraction-by-id---get-apiattractionsid) <br>
-`     ├──`[[POST]](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#create-an-attraction---post-apiattractions) <br>
-`     └──`[[PUT]](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint#update-an-attraction---put-apiattractions) <br>
+`│    ├──`[/emissions]() <br>
+`│    │    ├──`[[GET]]() <br>
+`│    │    ├──`[/aggregation]() <br>
+`│    │    │    └──`[[GET]]() <br>
+`│    │    ├──`[/transport]() <br>
+`│    │    │    └──`[[GET]]() <br>
+`│    │    └──`[/distance]() <br>
+`│    │         └──`[[GET]]() <br>
+`│    └──`[/visits]() <br>
+`│         ├──`[[GET]]() <br>
+`│         └──`[/stats]() <br>
+`│              └──`[[GET]]() <br>
+`├──`[/tracking](https://github.com/matteoklee/co2_hs-harz/wiki/Attraction-Endpoint) <br>
+`│    └──`[[POST]]() <br>
+`└──`[/transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint) <br>
+`     ├──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransport) <br>
+`     ├──`[/size](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportsize) <br>
+`     │    ├──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportsize) <br>
+`     │    └──`[/{id}](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportsizeid) <br>
+`     │         └──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportsizeid) <br>
+`     └──`[/fuel](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuel) <br>
+`          ├──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuel) <br>
+`          └──`[/{id}](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuelid) <br>
+`               └──`[[GET]](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#get-apitransportfuelid) <br>
