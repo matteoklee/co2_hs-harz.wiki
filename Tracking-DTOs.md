@@ -12,31 +12,31 @@ Die erhobenen Stats werden gebündelt in einem VisitorStats-Objekt abgespeichert
 
 ## Datenbank-Entitäten
 
-Die VisitorStatsEntity hat folgende Eigenschaften:
+Die **VisitorStatsEntity** hat folgende Eigenschaften:
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
 | visitorStatsId | Long | Identifikationsnummer des VisitorStats | 1 |
 | visitorStats | List of GenericStatEntities | Liste von erhobenen Stats | -- |
 | visitorStatsCreationDate | Date | Zeitpunkt der Speicherung | -- |
 
-Eine **GenericStatEntity **hat folgende Eigenschaften:
+Eine **GenericStatEntity** hat folgende Eigenschaften:
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
 | statEntityId | Long | Identifikationsnummer des Stats | 1 |
 | statEntityType | String | Typen-Bezeichner des Stats | "ButtonClick" |
 | statEntityName | String | Name des Stats (spezialisiert) | "CalculateButton" |
 
-Die Ausprägung **BooleanStatEntity **erweitert die generische Entität um:
+Die Ausprägung **BooleanStatEntity** erweitert die generische Entität um:
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
 | statEntityValue | Boolean | Gespeicherter Wahrheitswert | true |
 
-Die Ausprägung **NumericStatEntity **erweitert die generische Entität um:
+Die Ausprägung **NumericStatEntity** erweitert die generische Entität um:
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
 | statEntityValue | Double | Gespeicherter numerischer Wert | 42.0 |
 
-Die Ausprägung **StringStatEntity **erweitert die generische Entität um:
+Die Ausprägung **StringStatEntity** erweitert die generische Entität um:
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
 | statEntityValue | String | Gespeicherte Zeichenkette | "MeinNutzerStat" |
