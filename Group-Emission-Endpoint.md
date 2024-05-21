@@ -11,7 +11,7 @@ Für nähere Informationen zum Objekt `Group` oder `GroupEmission` siehe [Gruppe
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
-| GET    | /api/groupEmission       | Gibt Liste aller gespeicherten [Gruppenemissionen](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt) (anonymisiert) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body)
+| GET    | /api/private/groupEmission       | Gibt Liste aller gespeicherten [Gruppenemissionen](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt) (anonymisiert) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body)
 | POST    | /api/groupEmission        | Speichert eine neue [Gruppenemission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt) in der Datenbank | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-request-body) | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body-1) 
 
 ---
@@ -32,13 +32,22 @@ Folgende Header Values werden erwartet:
 Diese Methode erfordert keinen Request-Body
 
 ## API Response
-Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** eine Liste mit allen gespeicherten Gruppenemissionen zurückgeben.
+Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** eine Liste mit allen gespeicherten [Gruppenemissionen](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs#groupemissionresponsedto) zurückgeben.
 
 ### Response Body
 
-| KEY              | Type    |Beschreibung           | Beispiele                |
-|:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON Array  | Liste aller gespeicherten Gruppenemissionen    | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body-1)  |
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| groupEmissionId| Integer | Identifikationsnummer der Gruppenemission | 100 |
+| groupEmissionStartLocation | String | Startort der Route | "Wernigerode" |
+| groupEmissionEndLocation | String | Zielort der Route | "Magdeburg" |
+| groupEmissionDistance | Double | Länge der Route in Kilometern | 187 |
+| groupEmissionCustomTransportMedium | Boolean | Ob ein personalisiertes Transportmedium genutzt wurde | false |
+| groupEmissionTransportMediumId | Long | Identifikationsnummer des verwendeten Transportmediums | 211 |
+| groupId | Long | Identifikationsnummer der zugehörigen [Gruppe](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs) | 42 |
+| groupEmission | Double | Ausgestoßene Menge CO2 in Kilogramm | 37 |
+| groupEmissionScore | Double | Emissionswertung | 75.8 |
+| groupEmissionCreateDate| Date| Zeitstempel der Speicherung | "2023-12-07T18:02:11.483+00:00" |
 
 #### Beispiel Response Body
 ```json
@@ -47,6 +56,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
         "groupEmissionId": 1,
         "groupEmissionStartLocation": "Goslar",
         "groupEmissionEndLocation": "Berlin",
+        "groupEmissionDistance":100000.0
         "groupEmissionCustomTransportMedium": false,
         "groupEmissionTransportMediumId": 13,
         "groupId": 1,
@@ -67,20 +77,20 @@ Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage 
 Diese Methode erwartet keine besonderen Header.
 
 ### Body
-Folgende Wertepaare werden im Request Body benötigt:
+Folgende Wertepaare werden im Request Body benötigt (Siehe [GroupEmissionRequestDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs#groupemissionrequestdto)):
 
-| KEY              | Type   | Default      |Beschreibung                            | Beispiele             |
-|:----------------:|:------:|--------------|----------------------------------------|-----------------------|
-|startLocation     | String | -            | Name des Startorts                     | "Magdeburg"           |
-|endLocation       | String | -            | Name des Zielorts                      | "Wernigerode"         |
-|transportMediumDTO| JSON   | -            | Das verwendete [Transportmedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) Request-Objekt | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#beispiel-request-objekt) |
-|groupEmissionDTO       | JSON | -            | Emissionswert aus der [Emission API](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)-Anfrage und Gruppen-Credentials  | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#beispiel-objekt)         |
+| KEY              | Type   |Beschreibung                            | Beispiele             |
+|:----------------:|:------:|----------------------------------------|-----------------------|
+|startLocation     | String | Name des Startorts                     | "Magdeburg"           |
+|endLocation       | String | Name des Zielorts                      | "Wernigerode"         |
+|transportMediumDTO| [TransportMediumDTO](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#transportmediumdto) | Das verwendete [Transportmedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) Request-Objekt | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#beispiel-request-objekt) |
+|groupEmissionDTO       | [GroupEmissionDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs#groupemissiondto) | Emissionswert aus der [Emission API](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)-Anfrage und Gruppen-Credentials  | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#beispiel-objekt)         |
 
 <br>
 
 #### Beispiel Request Body:
 
-> ℹ️ Für `startLocation`, `endLocation` und `transportMediumDTO` sollte die Anfrage und für `groupEmission` die Antwort einer [Emission API](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)-Anfrage genutzt werden
+> ℹ️ Für `startLocation`, `endLocation` und `transportMediumDTO` sollte die Anfrage, und für `groupEmission` die Antwort einer [Emission API](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)-Anfrage genutzt werden
 
 ```json
 {
@@ -101,13 +111,22 @@ Folgende Wertepaare werden im Request Body benötigt:
 ```
 
 ## API Response
-Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** das erzeugte [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#als-response-objekt)-Objekt zurückgeben.
+Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** das erzeugte [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs#groupemissionresponsedto)-Objekt zurückgeben.
 
 ### Response Body
 
-| KEY              | Type    |Beschreibung           | Beispiele                |
-|:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON | Erzeugtes [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#als-response-objekt)-Objekt    | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#beispiel-objekt-1)  |
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| groupEmissionId| Integer | Identifikationsnummer der Gruppenemission | 100 |
+| groupEmissionStartLocation | String | Startort der Route | "Wernigerode" |
+| groupEmissionEndLocation | String | Zielort der Route | "Magdeburg" |
+| groupEmissionDistance | Double | Länge der Route in Kilometern | 187 |
+| groupEmissionCustomTransportMedium | Boolean | Ob ein personalisiertes Transportmedium genutzt wurde | false |
+| groupEmissionTransportMediumId | Long | Identifikationsnummer des verwendeten Transportmediums | 211 |
+| groupId | Long | Identifikationsnummer der zugehörigen [Gruppe](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs) | 42 |
+| groupEmission | Double | Ausgestoßene Menge CO2 in Kilogramm | 37 |
+| groupEmissionScore | Double | Emissionswertung | 75.8 |
+| groupEmissionCreateDate| Date| Zeitstempel der Speicherung | "2023-12-07T18:02:11.483+00:00" |
 
 #### Beispiel Response Body
 ```json
