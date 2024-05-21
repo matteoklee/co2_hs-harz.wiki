@@ -41,7 +41,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 | groupEmissionId| Integer | Identifikationsnummer der Gruppenemission | 100 |
 | groupEmissionStartLocation | String | Startort der Route | "Wernigerode" |
 | groupEmissionEndLocation | String | Zielort der Route | "Magdeburg" |
-| groupEmissionDistance | Double | Länge der Route in Kilometern | 187 |
+| groupEmissionDistance | Double | Länge der Route in Metern | 100000.0 |
 | groupEmissionCustomTransportMedium | Boolean | Ob ein personalisiertes Transportmedium genutzt wurde | false |
 | groupEmissionTransportMediumId | Long | Identifikationsnummer des verwendeten Transportmediums | 211 |
 | groupId | Long | Identifikationsnummer der zugehörigen [Gruppe](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs) | 42 |
@@ -83,6 +83,7 @@ Folgende Wertepaare werden im Request Body benötigt (Siehe [GroupEmissionReques
 |:----------------:|:------:|----------------------------------------|-----------------------|
 |startLocation     | String | Name des Startorts                     | "Magdeburg"           |
 |endLocation       | String | Name des Zielorts                      | "Wernigerode"         |
+| distance| Double | Länge der Route in Metern | 100000.0 |
 |transportMediumDTO| [TransportMediumDTO](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#transportmediumdto) | Das verwendete [Transportmedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) Request-Objekt | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#beispiel-request-objekt) |
 |groupEmissionDTO       | [GroupEmissionDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs#groupemissiondto) | Emissionswert aus der [Emission API](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)-Anfrage und Gruppen-Credentials  | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt#beispiel-objekt)         |
 
@@ -96,6 +97,7 @@ Folgende Wertepaare werden im Request Body benötigt (Siehe [GroupEmissionReques
 {
     "startLocation": "Goslar",
     "endLocation": "Berlin",
+    "distance":100000.0,
     "transportMediumDTO": {
         "transportMediumName": "pkw",
         "transportMediumSize": "medium",
@@ -120,7 +122,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 | groupEmissionId| Integer | Identifikationsnummer der Gruppenemission | 100 |
 | groupEmissionStartLocation | String | Startort der Route | "Wernigerode" |
 | groupEmissionEndLocation | String | Zielort der Route | "Magdeburg" |
-| groupEmissionDistance | Double | Länge der Route in Kilometern | 187 |
+| groupEmissionDistance | Double | Länge der Route in Metern | 100000.0 |
 | groupEmissionCustomTransportMedium | Boolean | Ob ein personalisiertes Transportmedium genutzt wurde | false |
 | groupEmissionTransportMediumId | Long | Identifikationsnummer des verwendeten Transportmediums | 211 |
 | groupId | Long | Identifikationsnummer der zugehörigen [Gruppe](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs) | 42 |
@@ -134,6 +136,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
     "groupEmissionId": 2,
     "groupEmissionStartLocation": "Goslar",
     "groupEmissionEndLocation": "Berlin",
+    "groupEmissionDistance": 100000.0,
     "groupEmissionCustomTransportMedium": false,
     "groupEmissionTransportMediumId": 13,
     "groupId": 1,
