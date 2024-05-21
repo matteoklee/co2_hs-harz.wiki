@@ -1,5 +1,5 @@
-Dieser API Endpunkt stellt Funktionen zur Speicherung und Abfrage von [Gruppenemissionen](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt) zur Verfügung.
-Für nähere Informationen zum Objekt `Group` oder `GroupEmission` siehe [Gruppen Objekt](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppen-Objekt), bzw. [Gruppenemission Objekt](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt)
+Dieser API Endpunkt stellt Funktionen zur Speicherung und Abfrage von [Gruppenemissionen](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs) zur Verfügung.
+Für nähere Informationen zum Objekt `Group` oder `GroupEmission` siehe [Gruppen Objekt](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs), bzw. [Gruppenemission Objekt](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs)
 
 > 🌐 http://217.160.66.229:8080/api/groupEmission
 
@@ -9,8 +9,8 @@ Für nähere Informationen zum Objekt `Group` oder `GroupEmission` siehe [Gruppe
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
-| GET    | /api/private/groupEmission       | Gibt Liste aller gespeicherten [Gruppenemissionen](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt) (anonymisiert) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body)
-| POST    | /api/groupEmission        | Speichert eine neue [Gruppenemission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemissions-Objekt) in der Datenbank | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-request-body) | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body-1) 
+| GET    | /api/private/groupEmission       | Gibt Liste aller gespeicherten [Gruppenemissionen](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs) (anonymisiert) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body)
+| POST    | /api/groupEmission        | Speichert eine neue [Gruppenemission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs) in der Datenbank | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-request-body) | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body-1) 
 
 ---
 
