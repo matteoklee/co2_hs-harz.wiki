@@ -9,8 +9,8 @@ Nachfolgender Artikel erfordert Kenntnis über das [TransportMedium](https://git
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
-| POST   | /api/emission         | Berechnet den CO<sub>2</sub> Ausstoß für ein Transportmedium zwischen Start- und Zielort | [EmissionsCalculationRequestDTO](#beispiel-request-body)    | [EmissionsCalculationResponseDTO](#beispiel-response-body) |
-| POST   | /api/emission/kids    | Berechnet den CO<sub>2</sub> Ausstoß für verschiedene Transportmedien zwischen Start- und Zielort | [EmissionsCalculationRequestDTO](#beispiel-request-body)    | [EmissionCalculationKidsResponseDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint#beispiel-response-body-1)-Array |
+| POST   | /api/emission         | Berechnet den CO<sub>2</sub> Ausstoß für ein Transportmedium zwischen Start- und Zielort | [JSON](#beispiel-request-body)    | [JSON](#beispiel-response-body) |
+| POST   | /api/emission/kids    | Berechnet den CO<sub>2</sub> Ausstoß für verschiedene Transportmedien zwischen Start- und Zielort | [JSON](#beispiel-request-body)    | [JSON](#beispiel-response-body-1)-Array |
 
 
 # POST /api/emission
