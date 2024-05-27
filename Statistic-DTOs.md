@@ -6,6 +6,18 @@ Um die Nutzung und die Ergebnisse des CO2-Rechners auswerten zu können, speiche
 
 Für die Statistiken werden keine eigenen Datenbankentitäten verwendet. Stattdessen werden [Group](https://github.com/matteoklee/co2_hs-harz/wiki/Group-DTOs)- und [GroupEmission-Entities](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs) verwendet.
 
+## StatisticTimeframe
+Diese Enum-Konstanten werden zur Beschreibung des von der Statistik umfassten Zeitraums genutzt.
+Folgende Zeiträume können verwendet werden:
+
+| KEY    | Alias | Statistiken umfassen nur Daten, welche... |
+|--------|---------------|-------|
+| TODAY | today | **heute** gespeichert wurden |
+| WEEK | week | **diese Woche** gespeichert wurden |
+| MONTH | month | **diesen Monat** gespeichert wurden |
+| YEAR | year | **dieses Jahr** gespeichert wurden |
+| TOTAL | total | **dieses Jahrhundert** gespeichert wurden |
+
 ## AggregationStatisticDTO
 Übermittelt Statistiken im Bezug auf Emissionen, Routen und Gruppen.
 <br>
