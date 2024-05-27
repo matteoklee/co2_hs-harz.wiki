@@ -88,7 +88,9 @@ Diese Methode erfordert keinen Request-Body
 Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code 200 - OK eine CSV-Datei mit allen gespeicherten Gruppenemissionen zurückgeben. Bei einem fehlenden, oder ungültigen Bearer-Token, wird der Response Code 401 - Unauthorized zurückgegeben.
 
 ### Response Body
+
 Es wird eine CSV-Datei mit allen gespeicherten [GroupEmisson](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs#datenbank-entit%C3%A4t) zurückgegeben
+
 ---
 
 # POST /api/groupEmission
