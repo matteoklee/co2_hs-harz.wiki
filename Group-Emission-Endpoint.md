@@ -69,7 +69,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 ---
 
 
-# GET /api/private/users/csv
+# GET /api/private/groupEmission/csv
 ## API Request
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
