@@ -9,7 +9,8 @@ Für nähere Informationen zum Objekt `Group` oder `GroupEmission` siehe [Gruppe
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
-| GET    | /api/private/groupEmission       | Gibt Liste aller gespeicherten [Gruppenemissionen](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs) (anonymisiert) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body)
+| GET    | /api/private/groupEmission       | Gibt Liste aller gespeicherten [Gruppenemissionen](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs) (anonymisiert) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body) |
+| GET    | /api/private/groupEmission/csv      | Exportiert eine CSV-Datei mit allen gespeicherten GroupEmissions | - | CSV-File |
 | POST    | /api/groupEmission        | Speichert eine neue [Gruppenemission](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs) in der Datenbank | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-request-body) | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint#beispiel-response-body-1) 
 
 ---
@@ -65,6 +66,29 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 ]
 ```
 
+---
+
+
+# GET /api/private/users/csv
+## API Request
+Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
+
+### Header
+Zur Autorisation wird ein gültiger JWT-Bearer-Token benötigt.
+Folgende Header Values werden erwartet:
+
+| Key | Value | Beispiel |
+|:---:|-------|----------|
+| Authorization | Bearer ... | "Bearer eyJh...xkuA" |
+
+### Body
+Diese Methode erfordert keinen Request-Body
+
+## API Response
+Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code 200 - OK eine CSV-Datei mit allen gespeicherten Gruppenemissionen zurückgeben. Bei einem fehlenden, oder ungültigen Bearer-Token, wird der Response Code 401 - Unauthorized zurückgegeben.
+
+### Response Body
+Es wird eine CSV-Datei mit allen gespeicherten [GroupEmisson](https://github.com/matteoklee/co2_hs-harz/wiki/Gruppenemission-DTOs#datenbank-entit%C3%A4t) zurückgegeben
 ---
 
 # POST /api/groupEmission
