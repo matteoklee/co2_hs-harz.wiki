@@ -5,6 +5,7 @@ Alle nachfolgenden Endpunkte sind aktuell unter dieser URL erreichbar: <br>
 ## Endpunkte
 | URL             | Beschreibung |
 |:---------------:|--------------|
+| /auth/[login](https://github.com/matteoklee/co2_hs-harz/wiki/Authorization-Endpoint#post-authlogin) | Nutzeranmeldung
 | /api/[emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)   | Berechnung der CO2 Emission
 | /api/[group](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Endpoint)| Abfrage und Verwaltung von Gruppen
 | /api/[groupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint)| Speichern und Abfragen von Gruppenemissionen
