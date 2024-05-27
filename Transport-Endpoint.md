@@ -8,6 +8,7 @@ Für nähere Informationen zum Objekt `TransportMedium` siehe [TransportMedium](
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
 | GET    | /api/transport        | Gibt Liste aller verfügbaren [Transportmedien](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body)
+| GET    | /api/private/transport/csv | Exportierte eine CSV-Datei mit allen gespeicherten TransportMedien | - | CSV-File
 | GET    | /api/transport/size        | Gibt Liste aller verfügbaren [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-1)
 | GET    | /api/transport/size/{id}   | Gibt Liste aller verfügbaren [Größen](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#größe)-Varianten für ein spezifisches [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium) mit `transportMediumName=id`  zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-2)
 | GET    | /api/transport/fuel        | Gibt Liste aller verfügbaren [Treibstoffe](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium#treibstoff) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint#beispiel-response-body-3)
@@ -55,6 +56,30 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
     }
 ]
 ```
+
+---
+
+# GET /api/private/transport/csv
+## API Request
+Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
+
+### Header
+Zur Autorisation wird ein gültiger JWT-Bearer-Token benötigt.
+Folgende Header Values werden erwartet:
+
+| Key | Value | Beispiel |
+|:---:|-------|----------|
+| Authorization | Bearer ... | "Bearer eyJh...xkuA" |
+
+### Body
+Diese Methode erfordert keinen Request-Body
+
+## API Response
+Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code 200 - OK eine CSV-Datei mit allen gespeicherten Transportmedien zurückgeben. Bei einem fehlenden, oder ungültigen Bearer-Token, wird der Response Code 401 - Unauthorized zurückgegeben.
+
+### Response Body
+
+Es wird eine CSV-Datei mit allen gespeicherten [Transportmedien](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#datenbank-entit%C3%A4t) zurückgegeben
 
 ---
 
