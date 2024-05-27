@@ -9,6 +9,7 @@ Dieser API Endpunkt stellt Funktionen zur Registrierung und Abfrage von Nutzerko
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
 | GET    | /api/private/users | Gibt Liste aller gespeicherten Nutzerkonten (zensiert) zurück | - | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint#beispiel-response-body)
+| GET    | /api/private/users/csv | Exportiert eine CSV-Datei mit allen gespeicherten Nutzern (ohne Passwort) | - | CSV-File
 | POST   | /api/private/register | Registriert ein neues Nutzerkonto | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint#beispiel-request-body) | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint#beispiel-response-body-1) 
 
 ---
