@@ -37,7 +37,7 @@ Folgende Request-Parameter können der URL angehangen werden:
 | timeframe | [StatisticTimeframe](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#statistictimeframe) | Nein | TOTAL | Von den Statistiken zu umfasstender Zeitraum | today |
 | groupId | Long | Nein | null | ID der Gruppe, nach welcher gefiltert werden soll (null = alle Gruppen) | 1 |
 | page | Integer | Nein | 0 | Seitenindex | 1 |
-| amount | Integer | Nein | 50 | Anzahl der Eintäge pro Seite | 200 |
+| amount | Integer | Nein | 50 | Anzahl der Einträge pro Seite | 200 |
 
 ## API Response
 Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** die geforderte Seite mit der definierten Länge der GroupEmission-Liste zurückgeben. Bei einem fehlenden, oder ungültigen Bearer-Token, wird der Response Code **401 - Unauthorized** zurückgegeben.
@@ -71,6 +71,8 @@ Wenn page < 0 oder amount < 1 ist, sowie wenn die Gruppe mit der gegebenen ID ni
    }
 ]
 ```
+---
+
 # GET /api/private/statistics/aggregation
 ## API Request
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
@@ -126,7 +128,9 @@ Siehe [AggregationStatisticsDTO](https://github.com/matteoklee/co2_hs-harz/wiki/
 }
 ```
 
-# POST /api/private/register
+---
+
+# GET /api/private/statistics/emissions/transport
 ## API Request
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
 
@@ -139,43 +143,227 @@ Folgende Header Values werden erwartet:
 | Authorization | Bearer ... | "Bearer eyJh...xkuA" |
 
 ### Body
-Folgende Wertepaare werden im Request Body benötigt:
+Diese Methode erfordert keinen Request-Body
 
-| KEY              | Type   | Default      |Beschreibung                            | Beispiele             |
-|:----------------:|:------:|--------------|----------------------------------------|-----------------------|
-| username | String | -            | Nutzername                     | "Max Mustermann"           |
-| password | String | -            | Passwort des Nutzers           | "passwort"         |
-| role | String | -            | Die Rolle des Nutzers | USER |
+### Request Parameters
+Folgende Request-Parameter können der URL angehangen werden:
 
-<br>
-
-#### Beispiel Request Body:
-
-> ℹ️ Für `password` sollte in jedem Fall ein **sicheres, zufallsgeneriertes** Passwort verwendet werden! Nutze ggf. einen [Online-Passwort-Generator](https://1password.com/password-generator/). Passwörter sollten entweder mit Stift und Papier, oder in einem [Passwortmanager](https://keepass.info/) gespeichert werden. Ein System zum Zurücksetzen von Passwörtern ist **nicht** vorgesehen und muss individuell von einem Admin durchgeführt werden!
-
-```json
-{
-    "username":"Max Mustermann",
-    "password":"passwort",
-    "role":"USER"
-}
-```
+| KEY              | Type    | Required | Default |Beschreibung           | Beispiele                |
+|:----------------:|:-------:|----|-----|-----------------------|--------------------------|
+| timeframe | [StatisticTimeframe](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#statistictimeframe) | Nein | TOTAL | Von den Statistiken zu umfasstender Zeitraum | today |
+| groupId | Long | Nein | null | ID der Gruppe, nach welcher gefiltert werden soll (null = alle Gruppen) | 1 |
+| topN | Integer | Nein | 5 | Anzahl der meistgenutzten TransportMedien (Länge der Ranking-Liste) | 10 |
 
 ## API Response
-Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** das erzeugte Nutzerkonto (zensiert) zurückgeben.
+Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** die geforderte Liste der meistgenutzten Transportmedien (absteigend geordnet) zurückgeben. Bei einem fehlenden, oder ungültigen Bearer-Token, wird der Response Code **401 - Unauthorized** zurückgegeben.
+Wenn topN < 1 ist oder wenn die Gruppe mit der gegebenen ID nicht gefunden werden konnte, wird Response Code **400 - Bad Request** mit einer entsprechenden Fehlernachricht zurückgegeben 
 
 ### Response Body
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | JSON | Erzeugtes Nutzerkonto (zensiert) | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint#beispiel-response-body-1)  |
+| -   | Array of [TransportMediumUsageDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#transportmediumusagedto) | Liste der meistgenutzen Transportmedien | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#beispiel-objekt-5)  |
 
 #### Beispiel Response Body
 ```json
+[
+    {
+      "transportMedium": {
+         "transportMediumName": "CAR",
+         "transportMediumSize": "LARGE",
+         "transportMediumFuel": "PETROL",
+         "transportMediumFuelConsumption": 5.2
+      },
+      "amount": 42
+   },
+   {
+      "transportMedium": {
+         "transportMediumName": "CAR",
+         "transportMediumSize": "MEDIUM",
+         "transportMediumFuel": "DIESEL",
+         "transportMediumFuelConsumption": 4.8
+      },
+      "amount": 24
+   },
+   ...
+]
+```
+
+---
+
+# GET /api/private/statistics/emissions/distance
+## API Request
+Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
+
+### Header
+Zur Autorisation wird ein gültiger JWT-Bearer-Token benötigt.
+Folgende Header Values werden erwartet:
+
+| Key | Value | Beispiel |
+|:---:|-------|----------|
+| Authorization | Bearer ... | "Bearer eyJh...xkuA" |
+
+### Body
+Diese Methode erfordert keinen Request-Body
+
+### Request Parameters
+Folgende Request-Parameter können der URL angehangen werden:
+
+| KEY              | Type    | Required | Default |Beschreibung           | Beispiele                |
+|:----------------:|:-------:|----|-----|-----------------------|--------------------------|
+| timeframe | [StatisticTimeframe](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#statistictimeframe) | Nein | TOTAL | Von den Statistiken zu umfasstender Zeitraum | today |
+| groupId | Long | Nein | null | ID der Gruppe, nach welcher gefiltert werden soll (null = alle Gruppen) | 1 |
+| topN | Integer | Nein | 5 | Anzahl der meistgenutzten TransportMedien (Länge der Ranking-Liste) | 10 |
+
+## API Response
+Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** die geforderte Liste der meistgenutzten Transportmedien (absteigend geordnet) zurückgeben. Bei einem fehlenden, oder ungültigen Bearer-Token, wird der Response Code **401 - Unauthorized** zurückgegeben.
+Wenn topN < 1 ist oder wenn die Gruppe mit der gegebenen ID nicht gefunden werden konnte, wird Response Code **400 - Bad Request** mit einer entsprechenden Fehlernachricht zurückgegeben 
+
+### Response Body
+
+| KEY              | Type    |Beschreibung           | Beispiele                |
+|:----------------:|:-------:|-----------------------|--------------------------|
+| averageDistance | Double | Durchschnittliche Routenlänge in Metern | 75140.0 | 
+| origins  | Array of [LocationUsageDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#locationusagedto) | Liste der meistgenutzen Startorte | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#beispiel-objekt-4)  |
+| destinations | Array of [LocationUsageDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#locationusagedto) | Liste der meistgenutzen Zielorte | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#beispiel-objekt-4)  |
+
+#### Beispiel Response Body
+Siehe [DistanceStatisticDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#distancestatisticdto)
+```json
 {
-    "userId": 1,
-    "username": "Max Mustermann",
-    "password": "",
-    "role": "USER"
+   "averageDistance": 75140.0,
+   "origins": [
+      {
+         "location": "Magdeburg",
+         "amount": 53
+      },
+      {
+         "location": "Berlin",
+         "amount": 29
+      }
+   ],
+   "destinations": [
+      {
+         "location": "Wernigerode",
+         "amount": 69
+      },
+      {
+         "location": "Goslar",
+         "amount": 13
+      }
+   ]
 }
+```
+
+---
+
+# GET /api/private/statistics/visits
+## API Request
+Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
+
+### Header
+Zur Autorisation wird ein gültiger JWT-Bearer-Token benötigt.
+Folgende Header Values werden erwartet:
+
+| Key | Value | Beispiel |
+|:---:|-------|----------|
+| Authorization | Bearer ... | "Bearer eyJh...xkuA" |
+
+### Body
+Diese Methode erfordert keinen Request-Body
+
+### Request Parameters
+Folgende Request-Parameter können der URL angehangen werden:
+
+| KEY              | Type    | Required | Default |Beschreibung           | Beispiele                |
+|:----------------:|:-------:|----|-----|-----------------------|--------------------------|
+| timeframe | [StatisticTimeframe](https://github.com/matteoklee/co2_hs-harz/wiki/Statistic-DTOs#statistictimeframe) | Nein | TOTAL | Von den Statistiken zu umfasstender Zeitraum | today |
+| page | Integer | Nein | 0 | Seitenindex | 1 |
+| amount | Integer | Nein | 50 | Anzahl der Einträge pro Seite | 200 |
+
+## API Response
+Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** die geforderte Seite mit der definierten Länge der VisitorStats-Liste zurückgeben. Bei einem fehlenden, oder ungültigen Bearer-Token, wird der Response Code **401 - Unauthorized** zurückgegeben.
+Wenn page < 0 oder amount < 1 ist, wird Response Code **400 - Bad Request** mit einer entsprechenden Fehlernachricht zurückgegeben 
+
+### Response Body
+
+| KEY              | Type    |Beschreibung           | Beispiele                |
+|:----------------:|:-------:|-----------------------|--------------------------|
+| -   | Array of [VisitorStatsResponseDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-DTOs#visitorstatsresponsedto) | Listenseite der gespeicherten VisitorStats-Objekte | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-DTOs#beispiel-objekt-1)  |
+
+#### Beispiel Response Body
+```json
+[
+   {
+      "id": 1,
+      "timestamp": "2024-04-19T12:56:32.024+00:00",
+      "visitorStats":[
+         {
+            "type": "ButtonClick",
+            "name": "CalculateButton",
+            "value": 42.0
+         },
+         {
+            "type": "Calculator",
+            "name": "UsesKidsVersion",
+            "value": true
+         }
+      ]
+   },
+   ...
+]
+```
+
+---
+
+# GET /api/private/statistics/visits/stats
+## API Request
+Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
+
+### Header
+Zur Autorisation wird ein gültiger JWT-Bearer-Token benötigt.
+Folgende Header Values werden erwartet:
+
+| Key | Value | Beispiel |
+|:---:|-------|----------|
+| Authorization | Bearer ... | "Bearer eyJh...xkuA" |
+
+### Body
+Diese Methode erfordert keinen Request-Body
+
+### Request Parameters
+Folgende Request-Parameter können der URL angehangen werden:
+
+| KEY              | Type    | Required | Default |Beschreibung           | Beispiele                |
+|:----------------:|:-------:|----------|---------|-----------------------|--------------------------|
+| type | String | Nein | null | Filter für Typ-Key der Statstik | "ButtonClick" |
+| name | String | Nein | null | Filter für Name-Key der Statstik | "CalculateButton" |
+| strict | Boolean | Nein | true | Definiert ob type, bzw. name im Vergleich mit den Daten identisch oder nur ähnlich sein müssen (true = identisch) | false |
+| page | Integer | Nein | 0 | Seitenindex | 1 |
+| amount | Integer | Nein | 50 | Anzahl der Einträge pro Seite | 200 |
+
+## API Response
+Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - OK** die geforderte Seite mit der definierten Länge der Stats-Liste zurückgeben. Bei einem fehlenden, oder ungültigen Bearer-Token, wird der Response Code **401 - Unauthorized** zurückgegeben.
+Wenn page < 0 oder amount < 1 ist, wird Response Code **400 - Bad Request** mit einer entsprechenden Fehlernachricht zurückgegeben 
+
+### Response Body
+
+| KEY              | Type    |Beschreibung           | Beispiele                |
+|:----------------:|:-------:|-----------------------|--------------------------|
+| -   | Array of [GenericStatDTO](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-DTOs#genericstatdto) | Listenseite der gespeicherten Stat-Objekte | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-DTOs#beispiel-objekt-2)  |
+
+#### Beispiel Response Body
+```json
+[
+   {
+      "type": "ButtonClick",
+      "name": "CalculateButton",
+      "value": 42.0
+   },
+   {
+      "type": "Calculator",
+      "name": "UsesKidsVersion",
+      "value": true
+   }
+]
 ```
