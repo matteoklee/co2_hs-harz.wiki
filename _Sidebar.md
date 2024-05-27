@@ -13,6 +13,7 @@
    1. [User](https://github.com/matteoklee/co2_hs-harz/wiki/User-Endpoint)
    1. [Emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)
    1. [Transport](https://github.com/matteoklee/co2_hs-harz/wiki/Transport-Endpoint)
+   1. [Group](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Endpoint)
    1. [GroupEmission](https://github.com/matteoklee/co2_hs-harz/wiki/Group-Emission-Endpoint)
    1. [Tracking](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-Endpoint)
    1. [Statistics](https://github.com/matteoklee/co2_hs-harz/wiki/Statistics-Endpoint)
