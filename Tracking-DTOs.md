@@ -76,7 +76,7 @@ Als Rückgabeobjekt bei API-Aufrufen (bspw. [GET api/statistics/visits](https://
 | KEY    | Type  | Beschreibung  | Beispiel  |
 |--------|-------|---------------|-----------|
 | id | Long | Identifikationsnummer des VisitorStats | 1 |
-| timestamp | Date | Zeitstempel des Speicherzeitpunkts | "2024-04-19T12:56:32.024+00:00" |
+| timestamp | String | Zeitstempel des Speicherzeitpunkts | "2024-04-19T12:56:32.024+00:00" |
 | visitorStats | Array of [GenericStatDTOs](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-DTOs#genericstatdto)| Array von GenericStatDTOs eines unbestimmten Typs | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Tracking-DTOs#beispiel-objekt-2) |
 
 #### Beispiel Objekt
