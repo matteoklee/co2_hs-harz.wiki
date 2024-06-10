@@ -7,7 +7,7 @@ Die Authentifikation ist ein notwendiger Schritt für die Nutzung von privaten E
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
-| POST    | /auth/login | Verifiziert Anmeldedaten und gibt bei Erfolg einen Bearer-Token zurück | [JSON]() | [JSON]()
+| POST    | /auth/login | Verifiziert Anmeldedaten und gibt bei Erfolg einen Bearer-Token zurück | [JSON]() | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/Authorization-Endpoint#beispiel-response-body)
 
 ---
 
