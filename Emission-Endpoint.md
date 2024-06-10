@@ -14,7 +14,7 @@ Nachfolgender Artikel erfordert Kenntnis über das [TransportMedium](https://git
 # POST /api/emission
 ## API Request
 Dieses Kapitel beschreibt, welche Angaben zur korrekten Ausführung der Anfrage benötigt werden.
-Der Endpunkt berechnet die CO2-Emission für ein [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs) auf einer festgelegten Route.
+Der Endpunkt berechnet die CO2-Emission für ein [TransportMedium](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs) auf einer ausgewählten Route.
 
 ### Header
 Diese Methode erwartet keine besonderen Header.
@@ -57,7 +57,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 |:----------------:|:-------:|-----------------------|--------------------------|
 | emission   | Double  | Co2-Emission in KG | 39.746796 |
 | distance | Double  | Routenlänge in Meter | 83854.0 |
-| yearsToBind | Double  | Anzahl der Jahre, bis 1 Baum diese Menge Co2 aufgenommen hätte | 3.17974368  |
+| yearsToBind | Double  | Dauer bis 1 Baum diese Menge Co2 aufgenommen hätte | JSON  |
 | neededTrees | Double  | Anzahl benötigter Bäume, um C02 in 1 Jahr aufzunehmen | 4  |
 
 #### Beispiel Response Body
@@ -123,7 +123,7 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 | transportMediumDTO | [TransportMediumDTO](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#transportmediumdto) | TransportMedium für welches die Berechnung gilt  | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#beispiel-objekt) |
 | emission   | Double  | Co2-Emission in KG | 12.23178298 |
 | distance | Double  | Routenlänge in Meter | 83854.0 |
-| yearsToBind | Double  | Anzahl der Jahre, bis 1 Baum diese Menge Co2 aufgenommen hätte | 0.9785426384  |
+| yearsToBind | Double  | Dauer bis 1 Baum diese Menge Co2 aufgenommen hätte | JSON  |
 | neededTrees | Double  | Anzahl benötigter Bäume, um C02 in 1 Jahr aufzunehmen | 1  |
 
 #### Beispiel Response Body
