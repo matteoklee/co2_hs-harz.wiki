@@ -43,7 +43,11 @@ Als Rückgabeobjekt bei API-Abrufen (bspw. [POST api/emission](https://github.co
 "emissionCalculationResponseDTO": {
    "emission": 32.74,
    "distance": 54321.0
-   "yearsToBind": 2.75,
+   "yearsToBind": {
+      "years": 6,
+      "months": 11,
+      "days": 22
+   },
    "neededTrees": 3
 }
 ```
@@ -56,7 +60,7 @@ Als Rückgabeobjekt bei API-Abrufen (bspw. [POST api/emission](https://github.co
 | transportMediumDTO | [TransportMediumDTO](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#transportmediumdto) | Zur Berechnung verwendetes Transportmedium | [JSON](https://github.com/matteoklee/co2_hs-harz/wiki/TransportMedium-DTOs#beispiel-objekt) |
 | emission | Double | Auf der Route ausgestoßene CO2-Äquivalente | 37.78 |
 | distance | Double | Länge der Route in Metern | 157670.7 |
-| yearsToBind | Double | Wie viel Jahre ein Baum benötigt um die Emission zu kompensieren | 2.7 |
+| yearsToBind | Double | Wie lange ein Baum benötigt um die Emission zu kompensieren, in Jahren, Monaten und Tagen | JSON |
 | neededTrees | Integer | Für die Kompensation in einem Jahr benötigte Bäume | 3 |
 
 #### Beispiel Objekt
@@ -70,7 +74,20 @@ Als Rückgabeobjekt bei API-Abrufen (bspw. [POST api/emission](https://github.co
    }
    "emission": 32.74,
    "distance": 54321.0
-   "yearsToBind": 2.75,
+   "yearsToBind": {
+      "years": 6,
+      "months": 11,
+      "days": 22
+   },
    "neededTrees": 3
 }
 ```
+
+## YearsToBindResponseDTO
+Als Rückgabeobjekt bei API-Abrufen (bspw. [POST api/emission](https://github.com/matteoklee/co2_hs-harz/wiki/Emission-Endpoint)):
+
+| KEY    | Type  | Beschreibung  | Beispiel  |
+|--------|-------|---------------|-----------|
+| years  | int | Ganze Jahre | 6 |
+| month | int | Ganze Monate | 11 |
+| days | int | Ganze Tage |22 |
