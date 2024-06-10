@@ -66,7 +66,11 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
 {
     "emission": 39.746796,
     "distance": 83854.0,
-    "yearsToBind": 3.17974368,
+    "yearsToBind": {
+        "years": 6,
+        "months": 11,
+        "days": 22
+    },
     "neededTrees": 4
 }
 ```
@@ -146,7 +150,11 @@ Die API wird, sofern kein Fehler aufgetreten ist, mit dem Response Code **200 - 
         },
         "emission": 11.3244827,
         "distance": 83854.0,
-        "yearsToBind": 0.905958616,
+        "yearsToBind": {
+            "years": 6,
+            "months": 11,
+            "days": 22
+        },
         "neededTrees": 1
     },
    ...
