@@ -7,7 +7,7 @@ Die Authentifikation ist ein notwendiger Schritt für die Nutzung von privaten E
 
 | Method | URL                   | Beschreibung                   | Beispiel Request Body                   | Beispiel Response       |
 |:------:|-----------------------|--------------------------------|-------------------------------------|-----------------------------|
-| POST    | /auth/login | Verifiziert Anmeldedaten und gibt bei Erfolg einen Bearer-Token zurück | [JSON]() | `eyJhb...xkuA` 
+| POST    | /auth/login | Verifiziert Anmeldedaten und gibt bei Erfolg einen Bearer-Token zurück | [JSON]() | [JSON]()
 
 ---
 
@@ -45,9 +45,11 @@ Sollten Nutzername und Passwort keinem Nutzerkonto zugeordnet werden können, wi
 
 | KEY              | Type    |Beschreibung           | Beispiele                |
 |:----------------:|:-------:|-----------------------|--------------------------|
-| -   | String | Erzeugten Bearer-Token | `eyJhbGciOiJIUzUxMiJ9.eyJzdW...xkuA`  |
+| token   | String | Erzeugten Bearer-Token | `eyJhbGciOiJIUzUxMiJ9.eyJzdW...xkuA`  |
 
 #### Beispiel Response Body
 ```
-eyJhbGciOiJIUzUxMiJ9.eyJzdW...xkuA
+{
+   "token":"eyJhbGciOiJIUzUxMiJ9.eyJzdW...xkuA"
+}
 ```
